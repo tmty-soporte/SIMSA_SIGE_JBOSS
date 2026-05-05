@@ -1,0 +1,1 @@
+<script language="javaScript" src="js/settings.js" type="text/javascript" ></script>

@@ -1,0 +1,92 @@
+body:nth-of-type(1) .tableTitle{
+    	background: #f3f3f3;
+	font-size: 20px;
+	font-weight: bold;
+	padding: 0px 5px;
+        text-align: center;
+}
+div#main-menu-bar{
+    display: none;
+}
+
+div#main-menu-bar table{
+    display: none;
+
+}
+body:nth-of-type(1) .title2 { 
+    margin: auto; 
+    font-size: 13px;
+    background-image: url('../img/headerbottom.gif');
+    width: 400px;
+    color: #ffffff;
+}
+.title{
+	font-size: 17px;
+	font-weight: bold;
+	/*background-image: url('../img/header.jpg');*/
+	width: 400px;
+	color: #484747;
+/*	color: #000000; */
+	text-align: center;
+}
+.footer{
+	width: 400px;
+	color: #a0a0a0;
+/*	color: #000000; 
+	text-align: left;*/
+}
+#main-menu-bar-table{
+    width:400px;
+}
+#logo-empresa-primero{
+    display:none;
+}
+body:nth-of-type(1) #msg {
+    position: absolute;
+    visibility: hidden;
+    top: 50%;
+    left: 0%;
+}
+#Usuario_bienvenida{
+    font-size: 10px;
+}
+.field-table{
+    /*width: 300px;*/
+    font-size: 13px;
+    font-weight: bold;
+    color: #484747;
+    background: white;
+}
+#registrar-lecturas-table{
+    width: 370px;
+}
+#contra_salir{
+    display: none;
+}
+#boton-retroceso-mobile{
+    display: block;
+    position:relative;
+    left: -100px;
+    width: 60px;
+    border: 1px solid black;
+    padding: 1px;
+    height: 20px;
+    border-radius: 5px;
+    background-color: #F3F3F3;
+    color: #484747;
+}
+#boton-retroceso-mobile2{
+    font-family: tahoma;
+    font-weight: bold;
+    display: block;
+    position:relative;
+    left: -145px;
+    width: 85px;
+    border: 1px solid black;
+    padding: 1px;
+    height: 20px;
+    border-radius: 5px;
+    background-color: #F3F3F3;
+    color: #484747;
+    margin-botton:10px;
+}

@@ -1,0 +1,1 @@
+    <script language="javaScript" src="js/anomalias.js" type="text/javascript"></script>

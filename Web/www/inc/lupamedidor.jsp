@@ -1,0 +1,1 @@
+<script language="javaScript" src="js/lupamedidor.js" type="text/javascript"></script>

@@ -1,0 +1,1647 @@
+<?xml version="1.0" encoding="windows-1252" ?>
+<!DOCTYPE tiles-definitions PUBLIC "-//Apache Software Foundation//DTD Tiles Configuration 1.1//EN" "http://jakarta.apache.org/struts/dtds/tiles-config_1_1.dtd">
+<tiles-definitions>
+    <definition name="tiles-defs"/>
+    <!-- DEFINICION BASE -->
+    <definition name="base.definition" path="/common/layout.jsp">
+        <put name="header" value="/common/header.jsp" />
+        <put name="menu" value="/common/menu.jsp" />
+        <put name="footer" value="/common/footer.jsp" />
+    </definition>
+     <!-- DEFINICION BASE POPUP -->
+    <definition name="base.definitionPopUp" path="/common/layoutPopUp.jsp">
+    </definition>
+    <!-- DEFINICION USUARIOS -->
+    <definition name="page.usuarios" extends="base.definition">
+        <put name="title" value="Catálogo de Usuarios" />
+        <put name="contenido" value="../usuarios.jsp" />
+        <put name="inc" value="../inc/usuarios.jsp" />
+    </definition>
+    <!-- DEFINICION CAT DEPARTAMENTOS -->
+    <definition name="page.CatDepartamentos" extends="base.definition">
+        <put name="title" value="Catálogo de Departamentos" />
+        <put name="contenido" value="../catDepartamentos.jsp" />
+        <put name="inc" value="../inc/catDepartamentos.jsp" />
+    </definition>
+     <!-- DEFINICION PRECIO CANCELACION CONTRATO -->
+    <definition name="page.precioCancelacionContrato" extends="base.definition">
+        <put name="title" value="Precio de Cancelacion de Contratos" />
+        <put name="contenido" value="../precioCancelacionContrato.jsp" />
+        <put name="inc" value="../inc/precioCancelacionContrato.jsp" />
+    </definition>
+     <!-- DEFINICION CAT TIPO CALLES -->
+    <definition name="page.CatTipoCalle" extends="base.definition">
+        <put name="title" value="Catálogo de Tipo de Calles" />
+        <put name="contenido" value="../catTipoCalle.jsp" />
+        <put name="inc" value="../inc/catTipoCalle.jsp" />
+    </definition>
+     <!-- DEFINICION CAT TITULO DE EMPLEO -->
+    <definition name="page.CatTituloTrabajo" extends="base.definition">
+        <put name="title" value="Catálogo de Titulos de Empleo" />
+        <put name="contenido" value="../catTituloTrabajo.jsp" />
+        <put name="inc" value="../inc/catTituloTrabajo.jsp" />
+    </definition>
+     <!-- DEFINICION CAT TIPO INTERIORES -->
+    <definition name="page.CatTipoInteriores" extends="base.definition">
+        <put name="title" value="Catálogo de Tipo Interiores" />
+        <put name="contenido" value="../catTipoInteriores.jsp" />
+        <put name="inc" value="../inc/catTipoInteriores.jsp" />
+    </definition>
+    <!-- DEFINICION ROLES -->
+    <definition name="page.roles" extends="base.definition">
+        <put name="title" value="Roles" />
+        <put name="contenido" value="../roles.jsp" />
+        <put name="inc" value="../inc/roles.jsp" />
+    </definition>
+    <!-- DEFINICION CLIENTES -->
+    <definition name="page.clientes" extends="base.definition">
+        <put name="title" value="Clientes" />
+        <put name="contenido" value="../clientes.jsp" />
+        <put name="inc" value="../inc/clientes.jsp" />
+    </definition>
+    <!-- DEFINICION CAT ANOMALIAS -->
+    <definition name="page.anomalias" extends="base.definition">
+        <put name="title" value="Catálogo de Anomalias" />
+        <put name="contenido" value="../anomalias.jsp"/>
+        <put name="inc" value="../inc/anomalias.jsp" />
+    </definition>
+    <!-- DEFINICION CAT MARCA MEDIDORES -->
+    <definition name="page.catmarcamedidores" extends="base.definition">
+        <put name="title" value="Catálogo de Marcas Medidores" />
+        <put name="contenido" value="../catmarcamedidores.jsp" />
+        <put name="inc" value="../inc/catmarcamedidores.jsp" />
+    </definition>
+    <!-- DEFINICION CAT TIPO CLIENTES -->
+    <definition name="page.cattipoclientes" extends="base.definition">
+        <put name="title" value="Catálogo de Tipo de Clientes" />
+        <put name="contenido" value="../cattipoclientes.jsp" />
+        <put name="inc" value="../inc/cattipoclientes.jsp" />
+    </definition>
+    <!-- DEFINICION CAT CLASE CLIENTES -->
+    <definition name="page.catclaseclientes" extends="base.definition">
+        <put name="title" value="Catálogo Clase de Clientes" />
+        <put name="contenido" value="../catclaseclientes.jsp" />
+        <put name="inc" value="../inc/catclaseclientes.jsp" />
+    </definition>
+    <!-- DEFINICION TYPEPERMISSIONS -->
+    <definition name="page.typePermissions" extends="base.definition">
+        <put name="title" value="Tipo de Permiso" />
+        <put name="contenido" value="../typePermissions.jsp" />
+        <put name="inc" value="../inc/typePermissions.jsp" />
+    </definition>
+    <!-- DEFINICION FUNCXPERMISSIONS -->
+    <definition name="page.funcxPermissions" extends="base.definition">
+        <put name="title" value="Funciones Por Permiso" />
+        <put name="contenido" value="../funcxPermissions.jsp" />
+        <put name="inc" value="../inc/funcxPermissions.jsp" />
+    </definition>
+    <!-- DEFINICION PERMISSIONS -->
+    <definition name="page.permissions" extends="base.definition">
+        <put name="title" value="Permisos" />
+        <put name="contenido" value="../permissions.jsp" />
+        <put name="inc" value="../inc/permissions.jsp" />
+    </definition>
+    <!-- DEFINICION DE INSPECCIONES -->
+    <definition name="page.inspecciones" extends="base.definition">
+        <put name="title" value="Inspecciones" />
+        <put name="contenido" value="../inspecciones.jsp" />
+        <put name="inc" value="../inc/inspecciones.jsp" />
+    </definition>
+    <!-- DEFINICION ALTA OTI -->
+    <definition name="page.altaInspecciones" extends="base.definition">
+        <put name="title" value="Alta de Inspecciones" />
+        <put name="contenido" value="../altaOTI.jsp" />
+        <put name="inc" value="../inc/inspecciones.jsp" />
+    </definition>
+    <!-- DEFINICION RESULTADOS DE INSPECCION -->
+    <definition name="page.inspeccionesResultadoDetalle" extends="base.definition">
+        <put name="title" value="Inspeccion Resultado Detalle" />
+        <put name="contenido" value="../resultadodeInspeccion.jsp" />
+        <put name="inc" value="../inc/inspecciones.jsp" />
+    </definition>
+    <!-- DEFINICION RESULTADOS DE MICROMEDICION -->
+    <definition name="page.micromedicionResultadoDetalle" extends="base.definition">
+        <put name="title" value="Micromedicion Resultado Detalle" />
+        <put name="contenido" value="../resultadoMicromedicion.jsp" />
+        <put name="inc" value="../inc/micromedicion.jsp" />
+    </definition>
+    <!-- DEFINICION ACC LOOK UP -->
+    <definition name="page.acclookup" extends="base.definition">
+        <put name="title" value="Buscar Cuentas" />
+        <put name="contenido" value="../lupacuenta.jsp" />
+        <put name="inc" value="../inc/lupacuenta.jsp" />
+    </definition>
+    <!-- DEFINICION FOL LOOK UP -->
+    <definition name="page.follookup" extends="base.definition">
+        <put name="title" value="Buscar Folios" />
+        <put name="contenido" value="../lupafolio.jsp" />
+        <put name="inc" value="../inc/lupafolio.jsp" />
+    </definition>
+    <!-- DEFINICION MET LOOK UP -->
+    <definition name="page.metlookup" extends="base.definition">
+        <put name="title" value="Buscar Medidores" />
+        <put name="contenido" value="../lupamedidor.jsp" />
+        <put name="inc" value="../inc/lupamedidor.jsp" />
+    </definition>
+    <!-- DEFINICION CLN LOOK UP -->
+    <definition name="page.clnlookup" extends="base.definition">
+        <put name="title" value="Buscar Clientes" />
+        <put name="contenido" value="../lupacliente.jsp" />
+        <put name="inc" value="../inc/lupacliente.jsp" />
+    </definition>
+     <!-- DEFINICION CON LOOK UP -->
+    <definition name="page.conlookup" extends="base.definition">
+        <put name="title" value="Buscar Conceptos" />
+        <put name="contenido" value="../lupaconcepto.jsp" />
+        <put name="inc" value="../inc/lupaconcepto.jsp" />
+    </definition>
+    <!-- DEFINICION ALTA CONTRATO -->
+    <definition name="page.altacontrato" extends="base.definition">
+        <put name="title" value="Alta de Contrato" />
+        <put name="contenido" value="../altacontrato.jsp" />
+        <put name="inc" value="../inc/altacontrato.jsp" />
+    </definition>
+    <!-- DEFINICION APLICACIONES -->
+    <definition name="page.aplicaciones" extends="base.definition">
+        <put name="title" value="Aplicaciones" />
+        <put name="contenido" value="../aplicaciones.jsp" />
+        <put name="inc" value="../inc/aplicaciones.jsp" />
+    </definition>
+    <!-- DEFINICION CAT GIROS -->
+    <definition name="page.catgiros" extends="base.definition">
+        <put name="title" value="Catálogo de Giros" />
+        <put name="contenido" value="../catgiros.jsp" />
+        <put name="inc" value="../inc/catgiros.jsp" />
+    </definition>
+    <!-- DEFINICION CAT OBSERVACION DE PREDIOS -->
+    <definition name="page.catobservacionpredios" extends="base.definition">
+        <put name="title" value="Catálogo Observación de Predios" />
+        <put name="contenido" value="../catobservacionpredios.jsp" />
+        <put name="inc" value="../inc/catobservacionpredios.jsp" />
+    </definition>
+    <!-- DEFINICION CAT DE RESULTADOS -->
+    <definition name="page.catresultados" extends="base.definition">
+        <put name="title" value="Catálogo de Resultados" />
+        <put name="contenido" value="../catresultados.jsp" />
+        <put name="inc" value="../inc/catresultados.jsp" />
+    </definition>
+    <!-- DEFINICION FUNCIONALIDADES -->
+    <definition name="page.funcionalidades" extends="base.definition">
+        <put name="title" value="Funcionalidades" />
+        <put name="contenido" value="../funcionalidades.jsp" />
+        <put name="inc" value="../inc/funcionalidades.jsp" />
+    </definition>
+    <!-- DEFINICION CAT TRABAJO -->
+    <definition name="page.cattrabajo" extends="base.definition">
+        <put name="title" value="Catálogo  de Trabajo" />
+        <put name="contenido" value="../cattrabajo.jsp" />
+        <put name="inc" value="../inc/cattrabajo.jsp" />
+    </definition>
+    <!-- DEFINICION MODULOS -->
+    <definition name="page.modules" extends="base.definition">
+        <put name="title" value="Módulos" />
+        <put name="contenido" value="../modules.jsp" />
+        <put name="inc" value="../inc/modules.jsp" />
+    </definition>
+    <!-- DEFINICION PANTALLAS -->
+    <definition name="page.pantallas" extends="base.definition">
+        <put name="title" value="Pantallas" />
+        <put name="contenido" value="../pantallas.jsp" />
+        <put name="inc" value="../inc/pantallas.jsp" />
+    </definition>
+    <!-- DEFINICION SUBSISTEMA POR SECTOR -->
+    <definition name="page.subsec" extends="base.definition">
+        <put name="title" value="Subsistema por Sector" />
+        <put name="contenido" value="../subsec.jsp" />
+        <put name="inc" value="../inc/subsec.jsp" />
+    </definition>
+    <!-- DEFINICION INSPECCIONES -->
+    <definition name="page.inspecciones" extends="base.definition">
+        <put name="title" value="Inspecciones" />
+        <put name="contenido" value="../inspecciones.jsp" />
+        <put name="inc" value="../inc/inspecciones.jsp" />
+    </definition>
+    <!-- DEFINICION MICROMEDICION -->
+    <definition name="page.micromedicion" extends="base.definition">
+        <put name="title" value="Micromedición" />
+        <put name="contenido" value="../micromedicion.jsp" />
+        <put name="inc" value="../inc/micromedicion.jsp" />
+    </definition>
+    <!-- DEFINICION ALTA OTI -->
+    <definition name="page.altaInspecciones" extends="base.definition">
+        <put name="title" value="Alta de Inspecciones" />
+        <put name="contenido" value="../altaOTI.jsp" />
+        <put name="inc" value="../inc/inspecciones.jsp" />
+    </definition>
+    <!-- DEFINICION RESULTADOS DE INSPECCION -->
+    <definition name="page.inspeccionesResultadoDetalle" extends="base.definition">
+        <put name="title" value="Inspeccion Resultado Detalle" />
+        <put name="contenido" value="../resultadodeInspeccion.jsp" />
+        <put name="inc" value="../inc/inspecciones.jsp" />
+    </definition>
+    <!-- DEFINICION ALTA OTM -->
+    <definition name="page.altaMicromedicion" extends="base.definition">
+        <put name="title" value="Alta de Micromedición" />
+        <put name="contenido" value="../altaOTM.jsp" />
+        <put name="inc" value="../inc/micromedicion.jsp" />
+    </definition>
+    <!-- DEFINICION CAT MEDIDORES -->
+    <definition name="page.medidores" extends="base.definition">
+        <put name="title" value="Medidores" />
+        <put name="contenido" value="../medidores.jsp" />
+        <put name="inc" value="../inc/medidores.jsp" />
+    </definition>
+     <!-- DEFINICION CAT COLONIAS -->
+    <definition name="page.catcolonias"
+               extends="base.definition">
+          <put name="title" value="Catalago de Colonias" />
+          <put name="contenido" value="../catcolonias.jsp" />
+          <put name="inc" value="../inc/catcolonias.jsp" />
+    </definition>    
+    <definition name="page.catcoloniasAsec"
+               extends="base.definition">
+          <put name="title" value="Colonias" />
+          <put name="contenido" value="../catcoloniasAsec.jsp" />
+          <put name="inc" value="../inc/catcolonias.jsp" />
+    </definition>  
+     <!-- DEFINICION CAT SES BUSQUEDA -->
+    <definition name="page.catSesBusqueda"
+               extends="base.definition">
+          <put name="title" value="Estudios Socioeconómicos" />
+          <put name="contenido" value="../catses.jsp" />
+          <put name="inc" value="../inc/catses.jsp" />
+    </definition>  
+     <!-- DEFINICION CAT LECTURISTAS BUSQUEDA -->
+    <definition name="page.catlecturistas"
+               extends="base.definition">
+          <put name="title" value="Catálogo de Lecturistas" />
+          <put name="contenido" value="../catlecturistas.jsp" />
+          <put name="inc" value="../inc/catlecturistas.jsp" />
+    </definition>
+    <!-- DEFINICION CATCONCEPTOSGRUPOS -->
+    <definition name="page.catConceptosGrupos" extends="base.definition">
+        <put name="title" value="Grupos de Conceptos" />
+        <put name="contenido" value="../catconceptosGrupos.jsp" />
+        <put name="inc" value="../inc/catconceptosGrupos.jsp" />
+    </definition>
+    <!-- DEFINICION CATCONCEPTOS -->
+    <definition name="page.catconceptos" extends="base.definition">
+        <put name="title" value="Catálogo de Conceptos" />
+        <put name="contenido" value="../catconceptos.jsp" />
+        <put name="inc" value="../inc/catconceptos.jsp" />
+    </definition>
+    <!-- DEFINICION CATDESCUENTOS -->
+    <definition name="page.catdescuentos" extends="base.definition">
+        <put name="title" value="Catálogo de Descuentos" />
+        <put name="contenido" value="../catdescuentos.jsp" />
+        <put name="inc" value="../inc/catdescuentos.jsp" />
+    </definition>
+    <!-- DEFINICION DESCUENTOSXCONCEPTOS -->
+    <definition name="page.descuentosxconceptos" extends="base.definition">
+        <put name="title" value="Descuentos Por Conceptos" />
+        <put name="contenido" value="../descuentosxconceptos.jsp" />
+        <put name="inc" value="../inc/descuentosxconceptos.jsp" />
+    </definition>
+    <!-- DEFINICION CASHDESK -->
+    <definition name="page.cajaregistradora" extends="base.definition">
+        <put name="title" value="Caja Registradora" />
+        <put name="contenido" value="../cajaregistradora.jsp" />
+        <put name="inc" value="../inc/cajaregistradora.jsp" />
+    </definition>
+    <!-- DEFINICION CAJA EXTERNA ARCHIVO -->
+    <definition name="page.cajaExternaFile" extends="base.definition">
+        <put name="title" value="Caja Externa Captura Archivo" />
+        <put name="contenido" value="../cajaexternafile.jsp" />
+        <put name="inc" value="../inc/cajaexternafile.jsp" />
+    </definition>
+    <!-- DEFINICION CAJA EXTERNA TALON -->
+    <definition name="page.cajaExternaTalon" extends="base.definition">
+        <put name="title" value="Caja Externa Captura Talones" />
+        <put name="contenido" value="../cajaexternatalones.jsp" />
+        <put name="inc" value="../inc/cajaexternatalones.jsp" />
+    </definition>
+    <!-- DEFINICION CAPTURAR ESC -->
+    <definition name="page.capturarESC" extends="base.definition">
+        <put name="title" value="Capturar ESC" />
+        <put name="contenido" value="../estudiobusqueda.jsp" />
+        <put name="inc" value="../inc/estudiobusqueda.jsp" />
+    </definition>
+    <!-- DEFINICION EDITAR/VIEW ESC -->
+    <definition name="page.editarESC" extends="base.definition">
+        <put name="title" value="Editar ESC" />
+        <put name="contenido" value="../estudioedit.jsp" />
+        <put name="inc" value="../inc/estudioedit.jsp" />
+    </definition>
+    <!-- DEFINICION ALTA ESC -->
+    <definition name="page.altaESC" extends="base.definition">
+        <put name="title" value="Alta de ESC" />
+        <put name="contenido" value="../estudioalta.jsp" />
+        <put name="inc" value="../inc/estudioalta.jsp" />
+    </definition>
+    <!-- DEFINICION CAT TIPO CASA -->
+    <definition name="page.tipocasas" extends="base.definition">
+        <put name="title" value="Catálogo de Tipo de Casas" />
+        <put name="contenido" value="../cathouseType.jsp" />
+        <put name="inc" value="../inc/cathouseType.jsp" />
+    </definition>
+    <!-- DEFINICION CAT TIPO CLASEFUGA -->
+    <definition name="page.catClaseFuga" extends="base.definition">
+        <put name="title" value="Catalago Clase de Fuga" />
+        <put name="contenido" value="../catClaseFuga.jsp" />
+        <put name="inc" value="../inc/catClaseFuga.jsp" />
+    </definition>
+    <!-- DEFINICION CAT NIEVELES DE DESCUENTO X USUARIOS  -->
+    <definition name="page.CatNivelesDescuentosUsuarios" extends="base.definition">
+        <put name="title" value="Niveles de Descuento para Usuarios" />
+        <put name="contenido" value="../catNivelesDescuentosUsuarios.jsp" />
+        <put name="inc" value="../inc/catNivelesDescuentosUsuarios.jsp" />
+    </definition>
+    <!-- DEFINICION CAT NIEVELES DE DESCUENTO   -->
+    <definition name="page.CatNivelesDescuentos" extends="base.definition">
+        <put name="title" value="Niveles de Descuento" />
+        <put name="contenido" value="../CatNivelesDescuentos.jsp" />
+        <put name="inc" value="../inc/CatNivelesDescuentos.jsp" />
+    </definition>
+    <!-- DEFINICION CAT TIPO TELEFONO -->
+    <definition name="page.catTipoTelefono" extends="base.definition">
+        <put name="title" value="Catalago de Tipo de Telefono" />
+        <put name="contenido" value="../catTipoTelefono.jsp" />
+        <put name="inc" value="../inc/catTipoTelefono.jsp" />
+    </definition>
+     <!-- DEFINICION CAT TECNICOS -->
+    <definition name="page.tecnicos" extends="base.definition">
+        <put name="title" value="Catalago de Técnicos" />
+        <put name="contenido" value="../tecnicos.jsp" />
+        <put name="inc" value="../inc/tecnicos.jsp" />
+    </definition>
+     <!-- DEFINICION CAT TIPO NOTIFICACION -->
+    <definition name="page.catTipoNotificacion" extends="base.definition">
+        <put name="title" value="Catalago de Tipo de Notificacion" />
+        <put name="contenido" value="../catTipoNotificacion.jsp" />
+        <put name="inc" value="../inc/catTipoNotificacion.jsp" />
+    </definition>
+    <!-- DEFINICION CAT TIPO ORIGENFUGA -->
+    <definition name="page.catOrigenFuga" extends="base.definition">
+        <put name="title" value="Catalago Origen de Fuga" />
+        <put name="contenido" value="../catOrigenFuga.jsp" />
+        <put name="inc" value="../inc/catOrigenFuga.jsp" />
+    </definition>
+    <!-- DEFINICION CAT TIPO LLAMADA -->
+    <definition name="page.tipollamada" extends="base.definition">
+        <put name="title" value="Tipo de Llamadas" />
+        <put name="contenido" value="../catCallType.jsp" />
+        <put name="inc" value="../inc/catCallType.jsp" />
+    </definition>
+    <!-- DEFINICION CAT CIRCUIT -->
+    <definition name="page.circuit" extends="base.definition">
+        <put name="title" value="Circuit"/>
+        <put name="contenido" value="../catCircuit.jsp"/>
+        <put name="inc" value="../inc/catCircuit.jsp"/>
+    </definition>
+        <!-- DEFINICION CAT TIPO QUEJAS -->
+    <definition name="page.tipoquejas" extends="base.definition">
+        <put name="title" value="Catalago de Tipo de Quejas" />
+        <put name="contenido" value="../catComplaintType.jsp" />
+        <put name="inc" value="../inc/catComplaintType.jsp" />
+    </definition>
+           <!-- DEFINICION CAT TIPO QUEJAS 2 -->
+    <definition name="page.tipoquejas2" extends="base.definition">
+        <put name="title" value="Catalago de Tipo de Quejas Dos" />
+        <put name="contenido" value="../catComplaintType2.jsp" />
+        <put name="inc" value="../inc/catComplaintType2.jsp" />
+    </definition>
+     <!-- DEFINICION CAT TIPO TIPOFUGA -->
+    <definition name="page.catTipoFuga" extends="base.definition">
+        <put name="title" value="Catalago Tipo de Fuga" />
+        <put name="contenido" value="../catTipoFuga.jsp" />
+        <put name="inc" value="../inc/catTipoFuga.jsp" />
+    </definition>
+     <!-- DEFINICION CAT RANGOS -->
+    <definition name="page.catRangos" extends="base.definition">
+        <put name="title" value="Rangos" />
+        <put name="contenido" value="../catRangos.jsp" />
+        <put name="inc" value="../inc/catRangos.jsp" />
+    </definition>
+    <!-- DEFINICION CAT DIAMETROS -->
+    <definition name="page.catdiametros" extends="base.definition">
+        <put name="title" value="Catalago de Diametros" />
+        <put name="contenido" value="../catdiametros.jsp" />
+        <put name="inc" value="../inc/catdiametros.jsp" />
+    </definition>
+    <!-- DEFINICION CAT INSEN -->
+    <definition name="page.catinsen" extends="base.definition">
+        <put name="title" value="Administracion INSEN" />
+        <put name="contenido" value="../insen.jsp" />
+        <put name="inc" value="../inc/insen.jsp" />
+    </definition>
+    <!-- DEFINICION CAT INSEN EDIT -->
+    <definition name="page.catinsenedit" extends="base.definition">
+        <put name="title" value="INSEN" />
+        <put name="contenido" value="../insenEdit.jsp" />
+        <put name="inc" value="../inc/insen.jsp" />
+    </definition>
+    <!-- DEFINICION APERTURA CAJA -->
+    <definition name="page.aperturacaja" extends="base.definition">
+        <put name="title" value="Apertura Caja" />
+        <put name="contenido" value="../aperturacaja.jsp" />
+        <put name="inc" value="../inc/aperturacaja.jsp" />
+    </definition>
+    <!-- DEFINICION COBROS -->
+    <definition name="page.cobros" extends="base.definition">
+        <put name="title" value="Ventanillas" />
+        <put name="contenido" value="../cobros.jsp" />
+        <put name="inc" value="../inc/cobros.jsp" />
+    </definition>
+    <!-- CERRAR CAJA -->
+    <definition name="page.cerrarcaja" extends="base.definition">
+        <put name="title" value="Cerrar Caja" />
+        <put name="contenido" value="../cierrecaja.jsp" />
+        <put name="inc" value="../inc/cobros.jsp" />
+    </definition>
+    <!-- DEFINICION CERTIFICADO NO ADEUDO -->
+    <definition name="page.certificadonoadeudo" extends="base.definition">
+        <put name="title" value="Certificado No Adeudo" />
+        <put name="contenido" value="../certificadonoadeudo.jsp" />
+        <put name="inc" value="../inc/certnoadeudo.jsp" />
+    </definition>
+    <!-- DEFINICION CATALOGO CERTIFICADO NO ADEUDO -->
+    <definition name="page.catcertificadonoadeudo" extends="base.definition">
+        <put name="title" value="Catálogo Certificado No Adeudo" />
+        <put name="contenido" value="../catcertificadonoadeudo.jsp" />
+        <put name="inc" value="../inc/certnoadeudo.jsp" />
+    </definition>
+    <!-- DEFINICION FACTIBILIDAD -->
+    <definition name="page.factibilidad" extends="base.definition">
+        <put name="title" value="Factibilidades" />
+        <put name="contenido" value="../factibilidad.jsp" />
+        <put name="inc" value="../inc/factibilidad.jsp" />
+    </definition>
+    <!-- DEFINICION CAPTURA MENSUALIDAD -->
+    <definition name="page.capturamensualidad" extends="base.definition">
+        <put name="title" value="Captura de Mensualidades" />
+        <put name="contenido" value="../capturamensualidad.jsp" />
+        <put name="inc" value="../inc/factibilidad.jsp" />
+    </definition>
+    <!-- DEFINICION RESULTADO MENSUALIDAD -->
+    <definition name="page.resultadomensualidad" extends="base.definition">
+        <put name="title" value="Resultado de Mensualidades" />
+        <put name="contenido" value="../resultadomensualidad.jsp" />
+        <put name="inc" value="../inc/servicios.jsp" />
+    </definition>
+    <!-- DEFINICION DE INSPECTIONSMETERMICRO -->
+    <definition name="page.inspectionsMetersMicro" extends="base.definition">
+        <put name="title" value="Medidores Reportados por Inspecciones" />
+        <put name="contenido" value="../inspectionsMetersMicro.jsp" />
+        <put name="inc" value="../inc/inspectionsMetersMicro.jsp" />
+    </definition>
+    <!-- DEFINICION DE LECTURES -->
+    <definition name="page.lectures" extends="base.definition">
+        <put name="title" value="Lecturas" />
+        <put name="contenido" value="../lectures.jsp" />
+        <put name="inc" value="../inc/lectures.jsp" />
+    </definition>
+    <!-- DEFINICION DE REGISTRO MANUAL DE LECTURAS -->
+    <definition name="page.lecturesManual" extends="base.definition">
+        <put name="title" value="Registro Manual de Lecturas" />
+        <put name="contenido" value="../lecturesManual.jsp" />
+        <put name="inc" value="../inc/lectures.jsp" />
+    </definition>
+    <!-- DEFINICION DE CORTE PARCIAL -->
+    <definition name="page.corteParcial" extends="base.definition">
+        <put name="title" value="Entrega Parcial" />
+        <put name="contenido" value="../corteparcial.jsp" />
+        <put name="inc" value="../inc/corteparcial.jsp" />
+    </definition>
+    <!-- DEFINICION DE REVISION CORTE PARCIAL -->
+    <definition name="page.revisionCorteParcial" extends="base.definition">
+        <put name="title" value="Revision Entrega Parcial" />
+        <put name="contenido" value="../revisioncorteparcial.jsp" />
+        <put name="inc" value="../inc/revisioncorteparcial.jsp" />
+    </definition>
+    <!-- DEFINICION CAT TIPO TARIFAS -->
+    <definition name="page.tipotarifas" extends="base.definition">
+        <put name="title" value="Tipo de Tarifas" />
+        <put name="contenido" value="../catrates.jsp" />
+        <put name="inc" value="../inc/catrates.jsp" />
+    </definition>
+    <!-- DEFINICION FRACCIONAMIENTOS -->
+    <definition name="page.fraccionamientos" extends="base.definition">
+        <put name="title" value="Fraccionamientos" />
+        <put name="contenido" value="../neighborhood.jsp" />
+        <put name="inc" value="../inc/neighborhood.jsp" />
+    </definition>
+    <!-- DEFINICION DE DISPOSITIVOS AHORRADORES -->
+    <definition name="page.dispositivosahorradores" extends="base.definition">
+        <put name="title" value="Dispositivos Ahorradores" />
+        <put name="contenido" value="../dispositivosahorradores.jsp" />
+        <put name="inc" value="../inc/dispositivosahorradores.jsp" />
+    </definition>
+    <!-- DEFINICION DE ADMON SERVICIOS -->
+    <definition name="page.admonservicios" extends="base.definition">
+        <put name="title" value="Administración de Servicios" />
+        <put name="contenido" value="../admonservicios.jsp" />
+        <put name="inc" value="../inc/admonservicios.jsp" />
+    </definition>
+    <!-- DEFINICION DE VALIDACION DE LECTURAS -->
+    <definition name="page.lecturesValidate" extends="base.definition">
+        <put name="title" value="Validación de Lecturas" />
+        <put name="contenido" value="../lecturesValidate.jsp" />
+        <put name="inc" value="../inc/lectures.jsp" />
+    </definition>
+    <!-- DEFINICION  ALTA DE SERVICIOS -->
+    <definition name="page.servicios" extends="base.definition">
+        <put name="title" value="Alta Contrato" />
+        <put name="contenido" value="../altacontrato.jsp" />
+        <put name="inc" value="../inc/servicios.jsp" />
+    </definition>
+    
+    <definition name="page.datospredio" extends="base.definition">
+        <put name="title" value="Alta Contrato" />
+        <put name="contenido" value="../datosPredio.jsp" />
+        <put name="inc" value="../inc/servicios.jsp" />
+    </definition>
+    
+    <definition name="page.dirpredio" extends="base.definition">
+        <put name="title" value="Alta Direccion Fiscal" />
+        <put name="contenido" value="../dirPredio.jsp" />
+        <put name="inc" value="../inc/servicios.jsp" />
+    </definition>
+    
+    <definition name="page.concepcontrato" extends="base.definition">
+        <put name="title" value="Alta Direccion Fiscal" />
+        <put name="contenido" value="../conceptosContrato.jsp" />
+        <put name="inc" value="../inc/servicios.jsp" />
+    </definition>
+    <!-- DEFINICION CERTIFICADO NO ADEUDO -->
+    <definition name="page.certificadonoadeudo" extends="base.definition">
+        <put name="title" value="Certificado No Adeudo" />
+        <put name="contenido" value="../certificadonoadeudo.jsp" />
+        <put name="inc" value="../inc/servicios.jsp" />
+    </definition>
+    <!-- DEFINICION FACTIBILIDAD -->
+    <definition name="page.factibilidad" extends="base.definition">
+        <put name="title" value="Factibilidades" />
+        <put name="contenido" value="../factibilidad.jsp" />
+        <put name="inc" value="../inc/servicios.jsp" />
+    </definition>    
+    <!-- DEFINICION DE GENERACION DE ORDENES DE MICROMEDICION -->
+    <definition name="page.generacionOTM" extends="base.definition">
+        <put name="title" value="Generación de Ordenes de Micromedición" />
+        <put name="contenido" value="../generacionOTM.jsp" />
+        <put name="inc" value="../inc/lectures.jsp" />
+    </definition>
+    <!-- DEFINICION PAGINA INICIAL -->
+    <definition name="page.inicioSCS" extends="base.definition">
+        <put name="title" value="Bienvenido" />
+        <put name="contenido" value="../indexScs.jsp" />
+        <put name="inc" value="../inc/indexScs.jsp" />
+    </definition>
+	<!-- DEFINICION DE OTROS CARGOS -->
+    <definition name="page.otroscargos" extends="base.definition">
+        <put name="title" value="Otros Cargos" />
+        <put name="contenido" value="../otroscargos.jsp" />
+        <put name="inc" value="../inc/otroscargos.jsp" />
+	</definition>
+    <!-- DEFINICION DE GENERACION DE CONTRATO -->
+    <definition name="page.generacioncontrato" extends="base.definition">
+        <put name="title" value="Generación de Contrato" />
+        <put name="contenido" value="../generacioncontrato.jsp" />
+        <put name="inc" value="../inc/generacioncontrato.jsp" />
+    </definition>
+    <!--DEFINICION CORTE DE CAJA-->
+    <definition name="page.corteCaja" extends="base.definition">
+        <put name="title" value="Corte de Caja" />
+        <put name="contenido" value="../corteCaja.jsp" />
+        <put name="inc" value="../inc/corteCaja.jsp" />
+    </definition>
+    <!--DEFINICION DE LOTES -->
+    <definition name="page.lotes" extends="base.definition">
+        <put name="title" value="Lotes" />
+        <put name="contenido" value="../lotes.jsp" />
+        <put name="inc" value="../inc/lotes.jsp" />
+    </definition>
+	<!--DEFINICION DE ALTA DE LOTES -->
+    <definition name="page.altalote" extends="base.definition">
+        <put name="title" value="Alta de Lotes" />
+        <put name="contenido" value="../altalote.jsp" />
+        <put name="inc" value="../inc/lotes.jsp" />
+    </definition>	
+    <!--DEFINICION DETALLE DE CORTE DE CAJA-->
+    <definition name="page.corteCajaDetail" extends="base.definition">
+        <put name="title" value="Detalle de Corte" />
+        <put name="contenido" value="../corteCajaDetail.jsp" />
+        <put name="inc" value="../inc/corteCajaDetail.jsp" />
+    </definition>
+    <!--DEFINICION CORTE DE CAJA COORDINADOR-->
+    <definition name="page.corteCajaCoordi" extends="base.definition">
+        <put name="title" value="Confirmar Corte de Caja" />
+        <put name="contenido" value="../corteCajaCoordi.jsp" />
+        <put name="inc" value="../inc/corteCajaCoordi.jsp" />
+    </definition>
+    <!--DEFINICION CAMBIO DE CONTRASEÑA -->
+    <definition name="page.changepass" extends="base.definition">
+        <put name="title" value="Cambiar Contraseña" />
+        <put name="contenido" value="../changePass.jsp" />
+        <put name="inc" value="../inc/changePass.jsp" />
+    </definition>
+    <!-- DEFINICION DE SETTINGS -->
+    <definition name="page.settings" extends="base.definition">
+        <put name="title" value="Settings" />
+        <put name="contenido" value="../settings.jsp" />
+        <put name="inc" value="../inc/settings.jsp" />
+    
+    </definition>
+    <!--DEFINICION ACLARACIONES PRINCIPAL -->
+    <definition name="page.aclaraciones" extends="base.definition">
+        <put name="title" value="Aclaraciones" />
+        <put name="contenido" value="../aclaraciones.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+    <!--DEFINICION ACLARACIONES INSPECCIONES -->
+    <definition name="page.aclninspecciones" extends="base.definition">
+        <put name="title" value="Aclaraciones Inspecciones" />
+        <put name="contenido" value="../aclnInspecciones.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+    <!--DEFINICION ACLARACIONES QUEJAS -->
+    <definition name="page.aclnQuejas" extends="base.definition">
+        <put name="title" value="Aclaraciones Quejas" />
+        <put name="contenido" value="../aclnQuejas.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+    <!--DEFINICION ACLARACIONES EMERGENCIAS -->
+    <definition name="page.aclnEmergencias" extends="base.definition">
+        <put name="title" value="Aclaraciones Emergencias" />
+        <put name="contenido" value="../aclnEmergencias.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+     <!--DEFINICION ACLARACIONES ORDENES DE TRABAJO -->
+    <definition name="page.aclnOrdenes" extends="base.definition">
+        <put name="title" value="Aclaraciones Ordenes Trabajo" />
+        <put name="contenido" value="../aclnOrdenes.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+    <!--DEFINICION ACLARACIONES LECTURAS -->
+    <definition name="page.aclnLecturas" extends="base.definition">
+        <put name="title" value="Aclaraciones Lecturas" />
+        <put name="contenido" value="../aclnLecturas.jsp" />
+        <put name="inc" value="../inc/aclnLecturas.jsp" />
+    </definition>
+    <!--DEFINICION ACLARACIONES PAGOS -->
+    <definition name="page.aclnPagos" extends="base.definition">
+        <put name="title" value="Aclaraciones Pagos" />
+        <put name="contenido" value="../aclnPagos.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+    <!--DEFINICION ACLARACIONES TARIFAS -->
+    <definition name="page.aclnTarifas" extends="base.definition">
+        <put name="title" value="Aclaraciones Tarifas" />
+        <put name="contenido" value="../aclnTarifas.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+    <!--DEFINICION ACLARACIONES CARGOS -->
+    <definition name="page.aclnCargos" extends="base.definition">
+        <put name="title" value="Aclaraciones Cargos" />
+        <put name="contenido" value="../aclnCargos.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+    <!--DEFINICION ACLARACIONES GARANTIAS -->
+    <definition name="page.aclnGarantias" extends="base.definition">
+        <put name="title" value="Aclaraciones Garantias" />
+        <put name="contenido" value="../aclnGarantias.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+    <!--DEFINICION ACLARACIONES ENTREGAS -->
+    <definition name="page.aclnEntregas" extends="base.definition">
+        <put name="title" value="Aclaraciones Entregas" />
+        <put name="contenido" value="../aclnEntregas.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+     <!--DEFINICION ACLARACIONES SANCIONES -->
+    <definition name="page.aclnSanciones" extends="base.definition">
+        <put name="title" value="Aclaraciones Sanciones" />
+        <put name="contenido" value="../aclnSanciones.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+    <!--DEFINICION ACLARACIONES FACTURACIONES -->
+    <definition name="page.aclnFacturaciones" extends="base.definition">
+        <put name="title" value="Aclaraciones Facturaciones" />
+        <put name="contenido" value="../aclnFacturaciones.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+    <!--DEFINICION ACLARACIONES PAGOS FOLIOS -->
+    <definition name="page.aclnPagosFolio" extends="base.definition">
+        <put name="title" value="Aclaraciones Pagos Folio" />
+        <put name="contenido" value="../aclnPagosFolio.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+    <!--DEFINICION ACLARACIONES INSPECCIONES FOLIOS -->
+    <definition name="page.aclnInspeccionesFolio" extends="base.definition">
+        <put name="title" value="Aclaraciones Inspecciones Folio" />
+        <put name="contenido" value="../aclnInspeccionesFolio.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+    <!--DEFINICION ACLARACIONES OBSERVACIONES -->
+    <definition name="page.aclnObservaciones" extends="base.definition">
+        <put name="title" value="Aclaraciones Observaciones de Cuenta" />
+        <put name="contenido" value="../aclnObservaciones.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+    <!--DEFINICION ACLARACIONES FOLIOS -->
+    <definition name="page.aclnFolios" extends="base.definition">
+        <put name="title" value="Aclaraciones Folios" />
+        <put name="contenido" value="../aclnFolio.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+    <!--DEFINICION ACLARACIONES BITACORA PADRON -->
+    <definition name="page.aclnBitacoraPadron" extends="base.definition">
+        <put name="title" value="Aclaraciones Bitacora Padron" />
+        <put name="contenido" value="../aclnBitacoraPadron.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition> 
+    <!--DEFINICION ACLARACIONES CALENDARIO FACTURACION -->
+    <definition name="page.aclnCalendarioFacturacion" extends="base.definition">
+        <put name="title" value="Aclaraciones Calendario Facturacion" />
+        <put name="contenido" value="../aclnCalendarioFacturacion.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition> 
+    <!--DEFINICION ACLARACIONES JURIDICO -->
+    <definition name="page.aclnJuridico" extends="base.definition">
+        <put name="title" value="Aclaraciones Cobranza" />
+        <put name="contenido" value="../aclnJuridico.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+    <!--DEFINICION SUBSEC CLOSE Cierre de Estados de Subsistema Sector -->
+    <definition name="page.subsecClose" extends="base.definition">
+          <put name="title" value="Cierre de Estados" />
+          <put name="contenido" value="../subsecClose.jsp" />
+          <put name="inc" value="../inc/subsec.jsp" />
+    </definition>
+        <!--DEFINICION CANCELACION DE COBRO-->
+    <definition name="page.cancelaCobro" extends="base.definition">
+        <put name="title" value="Cancelación de Cobros" />
+        <put name="contenido" value="../cancelaCobro.jsp" />
+        <put name="inc" value="../inc/cancelaCobro.jsp" />
+    </definition>
+    <!--DEFINICION CANCELACION DE COBRO FOLIO-->
+    <definition name="page.cancelaCobroFolio" extends="base.definition">
+        <put name="title" value="Cancelación de Cobros Folio" />
+        <put name="contenido" value="../cancelaCobroFolio.jsp" />
+        <put name="inc" value="../inc/cancelaCobro.jsp" />
+    </definition>
+    <!--DEFINICION ALTA FACTIBILIDAD-->
+    <definition name="page.altafactibilidad" extends="base.definition">
+        <put name="title" value="Alta de Factibilidad" />
+        <put name="contenido" value="../altafactibilidad.jsp" />
+        <put name="inc" value="../inc/factibilidad.jsp" />
+    </definition>
+	
+    <!--DEFINICION DATOS CONSTRUCCION-->
+    <definition name="page.datosconstruccion" extends="base.definition">
+        <put name="title" value="Datos de Construccion" />
+        <put name="contenido" value="../datosconstruccion.jsp" />
+        <put name="inc" value="../inc/factibilidad.jsp" />
+    </definition>
+    <!--DEFINICION CONCEPTOS FACTIBILIDAD-->
+    <definition name="page.conceptosfactibilidad" extends="base.definition">
+        <put name="title" value="Conceptos de Factibilidad " />
+        <put name="contenido" value="../conceptosfactibilidad.jsp" />
+        <put name="inc" value="../inc/factibilidad.jsp" />
+    </definition>
+    <!--DEFINICION LECTURES SUMMARY -->
+    <definition name="page.lecturesSummary" extends="base.definition">
+        <put name="title" value="Resumen de Lecturas " />
+        <put name="contenido" value="../lecturesSummary.jsp" />
+        <put name="inc" value="../inc/lectures.jsp" />
+    </definition>
+    <!--DEFINICION DE LA PAGINA GENERAR RUTAS PARA LECTURISTAS-->
+    <definition name="page.generarRutas" extends="base.definition">
+        <put name="title" value="Administracion de Rutas" />
+        <put name="contenido" value="../generarRutas.jsp" />
+        <put name="inc" value="../inc/rutas.jsp" />
+    </definition>
+	<!--DEFINICION DE LA PAGINA MONITOR LECTURAS  -->
+    <definition name="page.monitorLecturas" extends="base.definition">
+        <put name="title" value="Monitorear Lecturas" />
+        <put name="contenido" value="../monitorLecturas.jsp" />
+        <put name="inc" value="../inc/monitorLecturas.jsp" />
+    </definition>
+    <!--DEFINICION LECTURES ACLARACIONES POPUP -->
+    <definition name="page.aclnLecturasPopUp" extends="base.definitionPopUp">
+        <put name="contenido" value="../aclnLecturas.jsp" />
+        <put name="inc" value="../inc/aclnLecturas.jsp" />
+    </definition>
+    <!--DEFINICION ENTREGAS MAP POPUP -->
+    <definition name="page.aclnEntegasMap" extends="base.definitionPopUp">
+        <put name="contenido" value="/aclnEntregasMap.jsp"/>
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+    <!--DEFINICION GENERACION FACTURACION -->
+    <definition name="page.generacionFacturacion" extends="base.definition">
+        <put name="title" value="Generacion Cargos de Facturación" />
+        <put name="contenido" value="../generacionFacturacion.jsp" />
+        <put name="inc" value="../inc/lectures.jsp" />
+    </definition>
+    <!--GENERACION DE PDF-->
+    <definition name="page.generaPDF" extends="base.definition">
+        <put name="title" value="Generacion de PDF Individuales" />
+        <put name="contenido" value="../generaPDF.jsp" />
+        <put name="inc" value="../inc/lectures.jsp" />
+    </definition>
+    <!--DEFINICION CONCEPTOS CATALOGO DOMICILIACION DE RECIBO-->
+        <definition name="page.domicializacionrecibo" extends="base.definition">
+        <put name="title" value="Catálogo de Domiciliación de Recibo" />
+        <put name="contenido" value="../domicializacionrecibos.jsp" />
+        <put name="inc" value="../inc/domicializacionrecibos.jsp" />
+    </definition>
+    <!--DEFINICION CONCEPTOS CATALOGO DOMICILIACION DE RECIBO-->
+        <definition name="page.domicializacionderecibo" extends="base.definition">
+        <put name="title" value="Catálogo de Domiciliación de Recibo" />
+        <put name="contenido" value="../domicializacionderecibo.jsp" />
+        <put name="inc" value="../inc/domicializacionderecibo.jsp" />
+    </definition>
+        <!--DEFINICION CONCEPTOS CATALOGO DE ACCIONES-->
+        <definition name="page.catacciones" extends="base.definition">
+        <put name="title" value="Catálogo de Acciones" />
+        <put name="contenido" value="../catacciones.jsp" />
+        <put name="inc" value="../inc/catacciones.jsp" />
+    </definition>
+    <!--DEFINICION DE CATALOGO DE FACTURACION-->
+    <definition name="page.CatTipoFacturacion" extends="base.definition">
+        <put name="title" value="Catálogo de Facturación" />
+        <put name="contenido" value="../CatTipoFacturacion.jsp" />
+        <put name="inc" value="../inc/CatTipoFacturacion.jsp" />
+    </definition>
+    <!--DEFINICION CONCEPTOS CATALOGO DE CONSTRUCTORAS-->
+        <definition name="page.catbuilders" extends="base.definition">
+        <put name="title" value="Catálogo de Constructoras" />
+        <put name="contenido" value="../catBuilders.jsp" />
+        <put name="inc" value="../inc/catBuilders.jsp" />
+    </definition>
+    <!--DEFINICION CONCEPTOS CATALOGO DE ACCIONES-->
+    <definition name="page.despachos" extends="base.definition">
+        <put name="title" value="Catálogo de Despachos" />
+        <put name="contenido" value="../despachos.jsp" />
+        <put name="inc" value="../inc/despachos.jsp" />
+    </definition>
+    <!--DEFINICION DOMICILIACION MENU-->
+    <definition name="page.domiciliacionMenu" extends="base.definition">
+        <put name="title" value="Menú de Domiciliación" />
+        <put name="contenido" value="../domiciliacionPrincipal.jsp" />
+        <put name="inc" value="../inc/domiciliacionPrincipal.jsp" />
+    </definition>
+    <!--DEFINICION DOMICILIACION REPORTE-->
+    <definition name="page.domiciliacionReporte" extends="base.definition">
+        <put name="title" value="Reporte de domiciliados" />
+        <put name="contenido" value="../domiciliacionReporte.jsp" />
+        <put name="inc" value="../inc/domiciliacionReporte.jsp" />
+    </definition>
+    <!--DEFINICION DOMICILIACION GENERACION-->
+    <definition name="page.domiciliacionGeneracion" extends="base.definition">
+        <put name="title" value="Generación de texto" />
+        <put name="contenido" value="../domiciliacionGeneracion.jsp" />
+        <put name="inc" value="../inc/domiciliacionGeneracion.jsp" />
+    </definition>
+    <!--DEFINICION DOMICILIACION REACTIVAR-->
+    <definition name="page.domiciliacionReactivar" extends="base.definition">
+        <put name="title" value="Reactivar cuentas" />
+        <put name="contenido" value="../domiciliacionReactivar.jsp" />
+        <put name="inc" value="../inc/domiciliacionReactivar.jsp" />
+    </definition>
+    <!--DEFINICION DOMICILIACION RENOMBRAR-->
+    <definition name="page.domiciliacionRenombrar" extends="base.definition">
+        <put name="title" value="Renombrar Archivos" />
+        <put name="contenido" value="../domiciliacionRenonmbrar.jsp" />
+        <put name="inc" value="../inc/domiciliacionRenonmbrar.jsp" />
+    </definition>
+        <!--DEFINICION DOMICILIACION RENOMBRAR-->
+    <definition name="page.domiciliacionRenombrarEdit" extends="base.definition">
+        <put name="title" value="Renombrar Archivos" />
+        <put name="contenido" value="../domiciliacionRenombrarEdit.jsp" />
+        <put name="inc" value="../inc/domiciliacionRenombrarEdit.jsp" />
+    </definition>
+    <!--DEFINICION DOMICILIACION APLICAR-->
+    <definition name="page.domiciliacionAplicar" extends="base.definition">
+        <put name="title" value="Aplicación de Archivos" />
+        <put name="contenido" value="../domiciliacionAplicar.jsp" />
+        <put name="inc" value="../inc/domiciliacionAplicar.jsp" />
+    </definition>
+    <!--DEFINICION DOMICILIACION APLICAR RESULTADO VALIDACION-->
+    <definition name="page.domiciliacionAplicarResp" extends="base.definition">
+        <put name="title" value="Aplicación de Respuesta de Validación" />
+        <put name="contenido" value="../domiciliacionAplicarResp.jsp" />
+        <put name="inc" value="../inc/domiciliacionAplicarResp.jsp" />
+    </definition>
+        <!--DEFINICION DOMICILIACION APLICAR BASE CLIENTES-->
+    <definition name="page.domiciliacionAplicarRespBc" extends="base.definition">
+        <put name="title" value="Aplicación de Base Clientes" />
+        <put name="contenido" value="../domiciliacionAplicarRespBc.jsp" />
+        <put name="inc" value="../inc/domiciliacionAplicarRespBc.jsp" />
+    </definition>
+     <!--DEFINICION DOMICILIACION APLICAR RESULTADO RESPUESTA LIQUIDACION-->
+    <definition name="page.domiciliacionAplicarRespLq" extends="base.definition">
+        <put name="title" value="Aplicación de Respuesta de Liquidación" />
+        <put name="contenido" value="../domiciliacionAplicarRespLq.jsp" />
+        <put name="inc" value="../inc/domiciliacionAplicarRespLq.jsp" />
+    </definition>
+    <!--DEFINICION DOMICILIACION APLICAR RESULTADO RESPUESTA LIQUIDACION-->
+    <definition name="page.domiciliacionAplicarRespRc" extends="base.definition">
+        <put name="title" value="Aplicación de Respuesta de Cobro" />
+        <put name="contenido" value="../domiciliacionAplicarRespRc.jsp" />
+        <put name="inc" value="../inc/domiciliacionAplicarRespRc.jsp" />
+    </definition>
+    <!--DEFINICION RESULTADO MENSUALIDAD-->
+    <definition name="page.resultadomensualidad" extends="base.definition">
+        <put name="title" value="Resultado de Mensualidades " />
+        <put name="contenido" value="../resultadomensualidad.jsp" />
+        <put name="inc" value="../inc/resultadomensualidad.jsp" />
+    </definition>
+     <!--DEFINICION CAMBIO NOMBRE CUENTA-->
+    <definition name="page.cambioNombreCuenta" extends="base.definition">
+        <put name="title" value="Cambio de Propietario" />
+        <put name="contenido" value="../cambioNombreCuenta.jsp" />
+        <put name="inc" value="../inc/cambioNombreCuenta.jsp" />
+    </definition>
+     <!--DEFINICION LIGAR CUENTAS CON LOTES-->
+    <definition name="page.ligarCuentasLotes" extends="base.definition">
+        <put name="title" value="Asignaciòn de Lotes" />
+        <put name="contenido" value="../ligarCuentasLotes.jsp" />
+        <put name="inc" value="../inc/ligarCuentasLotes.jsp" />
+    </definition>
+    <!--DEFINICION LISTA DE LOTES-->
+    <definition name="page.lotesList" extends="base.definition">
+        <put name="title" value="Lista de Lotes" />
+        <put name="contenido" value="../ligarCuentasLotesList.jsp" />
+        <put name="inc" value="../inc/ligarCuentasLotesList.jsp" />
+    </definition>
+     <!--DEFINICION REPORTE CORTE CAJERA-->
+    <definition name="page.reporteCorteCajera" extends="base.definition">
+        <put name="title" value="Generacion de Reportes de Cajeras" />
+        <put name="contenido" value="../reporteCorteCajera.jsp" />
+        <put name="inc" value="../inc/reporteCorteCajera.jsp" />
+    </definition>
+     <!--DEFINICION REPORTE CORTE UBICACION-->
+    <definition name="page.reporteCorteUbicacion" extends="base.definition">
+        <put name="title" value="Generacion de Reportes por Ubicacion" />
+        <put name="contenido" value="../reporteCorteUbicacion.jsp" />
+        <put name="inc" value="../inc/reporteCorteUbicacion.jsp" />
+    </definition>
+    <!--DEFINICION REIMPRECION FACTURACION-->
+    <definition name="page.reImpresion" extends="base.definition">
+        <put name="title" value="Emision de Duplicados" />
+        <put name="contenido" value="../reImpresion.jsp" />
+        <put name="inc" value="../inc/reImpresion.jsp" />
+    </definition>
+     <!--DEFINICION ORDENAMIENTO RUTAS -->
+    <definition name="page.ordenaRutas" extends="base.definition">
+        <put name="title" value="Ordenamiento de Rutas" />
+        <put name="contenido" value="../ordenaRutas.jsp" />
+        <put name="inc" value="../inc/rutas.jsp" />
+    </definition>
+    <!--DEFINICION RANGOS DE RUTAS -->
+    <definition name="page.rangoRutas" extends="base.definition">
+        <put name="title" value="Rango de Rutas" />
+        <put name="contenido" value="../rangoRutas.jsp" />
+        <put name="inc" value="../inc/rutas.jsp" />
+    </definition>
+       <!--DEFINICION RANGOS DE ENTREGA -->
+    <definition name="page.rangoEntrega" extends="base.definition">
+        <put name="title" value="Ordenamiento de Rutas de Entrega" />
+        <put name="contenido" value="../rangoEntrega.jsp" />
+        <put name="inc" value="../inc/rutas.jsp" />
+    </definition>
+     <!--DEFINICION MUESTRA RUTAS DE ENTREGA -->
+    <definition name="page.muestraRutasEntrega" extends="base.definition">
+        <put name="title" value="Rutas de Entrega" />
+        <put name="contenido" value="../muestraRutasEntrega.jsp" />
+        <put name="inc" value="../inc/rutas.jsp" />
+    </definition>
+    <!--DEFINICION ADMON CUENTAS BUSQUEDA-->
+    <definition name="page.admoncuentasbusqueda" extends="base.definition">
+        <put name="title" value="Administracion de Cuentas" />
+        <put name="contenido" value="../admoncuentasbusqueda.jsp" />
+        <put name="inc" value="../inc/admoncuentas.jsp" />
+    </definition>
+    <!--DEFINICION ADMON CUENTAS ACTUALIZACION-->
+    <definition name="page.admoncuentasactualizacion" extends="base.definition">
+        <put name="title" value="Administracion de Cuentas" />
+        <put name="contenido" value="../admoncuentasactualizacion.jsp" />
+        <put name="inc" value="../inc/admoncuentas.jsp" />
+    </definition>
+    <!--DEFINICION RESULTADO DESCUENTOS-->
+    <definition name="page.descuentos" extends="base.definition">
+        <put name="title" value="Descuentos" />
+        <put name="contenido" value="../descuentos.jsp" />
+        <put name="inc" value="../inc/descuentos.jsp" />
+    </definition>
+    <!--PANTALLA PARA PARCIALIZAR-->
+    <definition name="page.parcializar" extends="base.definition">
+        <put name="title" value="Parcializar" />
+        <put name="contenido" value="../parcializar.jsp" />
+        <put name="inc" value="../inc/parcializar.jsp" />
+    </definition>
+     <!--DEFINICION CANCELAR CUENTA-->
+    <definition name="page.cancelarCuenta" extends="base.definition">
+        <put name="title" value="Cancelar Cuenta" />
+        <put name="contenido" value="../cancelarCuenta.jsp" />
+        <put name="inc" value="../inc/cancelarCuenta.jsp" />
+    </definition>
+	<!--DEFINICION ACLARACIONES DESCUENTOS -->
+    <definition name="page.aclnDescuentos" extends="base.definition">
+        <put name="title" value="Aclaraciones Descuentos" />
+        <put name="contenido" value="../aclnDescuentos.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+	<!--DEFINICION ACLARACIONES RETENCIONES -->
+    <definition name="page.aclnRetenciones" extends="base.definition">
+        <put name="title" value="Aclaraciones Retenciones" />
+        <put name="contenido" value="../aclnRetenciones.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+	<!--DEFINICION ACLARACIONES DESCUENTOS FOLIOS -->
+    <definition name="page.aclnDescuentosFolio" extends="base.definition">
+        <put name="title" value="Aclaraciones Descuentos Folios" />
+        <put name="contenido" value="../aclnDescuentosFolio.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+	<!--DEFINICION ACLARACIONES PARCIALIDADES -->
+    <definition name="page.aclnParcialidades" extends="base.definition">
+        <put name="title" value="Aclaraciones Parcialidades" />
+        <put name="contenido" value="../aclnParcialidades.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+	<!--DEFINICION ACLARACIONES FACTIBILIDADES -->
+    <definition name="page.aclnFactibilidades" extends="base.definition">
+        <put name="title" value="Aclaraciones Factibilidades" />
+        <put name="contenido" value="../aclnFactibilidades.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+     <!--DEFINICION PRECIO DE CONCEPTO-->
+    <definition name="page.catprecioconcepto" extends="base.definition">
+        <put name="title" value="Precios de Conceptos" />
+        <put name="contenido" value="../catprecioconcepto.jsp" />
+        <put name="inc" value="../inc/catprecioconcepto.jsp" />
+    </definition>
+    <definition name="page.generaReporteParcialidad" extends="base.definition">
+        <put name="title" value="Generar Reporte de Parcialidad" />
+        <put name="contenido" value="../generaReporteParcialidad.jsp" />
+        <put name="inc" value="../inc/generaReporteParcialidad.jsp" />
+    </definition>
+    <!--DEFINICION DE GENERACION DE REPORTE DE CAJA EXTERNA-->
+    <definition name="page.reporteCajaExterna" extends="base.definition">
+        <put name="title" value="Reporte de CajaExterna" />
+        <put name="contenido" value="../reporteCajaExterna.jsp" />
+        <put name="inc" value="../inc/reporteCajaExterna.jsp" />
+    </definition>    
+    <definition name="page.reporteCajaExternaDet" extends="base.definition">
+        <put name="title" value="Reporte Detallado de CajaExterna" />
+        <put name="contenido" value="../reporteCajaExternaDet.jsp" />
+        <put name="inc" value="../inc/reporteCajaExternaDet.jsp" />
+    </definition> 
+        <!--DEFINICION DE RETENCION DE CUENTA-->
+    <definition name="page.retencionCuenta" extends="base.definition">
+        <put name="title" value="Retención de cuenta" />
+        <put name="contenido" value="../retencionCuenta.jsp" />
+        <put name="inc" value="../inc/retencionCuenta.jsp" />
+    </definition>   
+     <!--DEFINICION HISTORIAS AUTOMATICAS-->
+    <definition name="page.historiasAutomaticas" extends="base.definition">
+        <put name="title" value="Historias Automáticas" />
+        <put name="contenido" value="../historiasAutomaticas.jsp" />
+        <put name="inc" value="../inc/historiasAutomaticas.jsp" />
+    </definition>
+    <!--DEFINICION DE CONDICIONAMIENTO DE CUENTA-->
+    <definition name="page.condicionaCuenta" extends="base.definition">
+        <put name="title" value="Condicionar cuenta" />
+        <put name="contenido" value="../condicionaCuenta.jsp" />
+        <put name="inc" value="../inc/condicionaCuenta.jsp" />
+    </definition>   
+    <!--DEFINICION DE ACLARACIONES CUENTAS CONDICIONADAS-->
+    <definition name="page.aclaraCondicionar" extends="base.definition">
+        <put name="title" value="Aclaraciones Cuentas Condicionadas" />
+        <put name="contenido" value="../aclnCondiciona.jsp" />
+        <put name="inc" value="../inc/aclnCondiciona.jsp" />
+    </definition>   
+    <!--DEFINICION DE CANCELACION DE COBRO DESPUES DE CIERRE DE CAJAS-->
+    <definition name="page.cancelaCobroSiempre" extends="base.definition">
+        <put name="title" value="Cancelar Pago Indebido" />
+        <put name="contenido" value="../cancelaCobroSiempre.jsp" />
+        <put name="inc" value="../inc/cancelaCobro.jsp" />
+    </definition>
+    <!--DEFINICION DE JURIDICO-->
+    <definition name="page.juridico" extends="base.definition">
+        <put name="title" value="Cobranza" />
+        <put name="contenido" value="../juridico.jsp" />
+        <put name="inc" value="../inc/juridico.jsp" />
+    </definition> 
+    <!--DEFINICION DE ACCIONES JURIDICO-->
+    <definition name="page.juridicoAcciones" extends="base.definitionPopUp">
+        <put name="title" value="Seguimiento de Cuentas" />
+        <put name="contenido" value="../juridicoAcciones.jsp" />
+        <put name="inc" value="../inc/juridico.jsp" />
+    </definition> 
+       <!--DEFINICION DE REASIGNACION JURIDICO-->
+    <definition name="page.reasignardespacho" extends="base.definitionPopUp">
+        <put name="title" value="Reasignacion de Cuentas" />
+        <put name="contenido" value="../reasignardespacho.jsp" />
+        <put name="inc" value="../inc/juridico.jsp" />
+    </definition> 
+     <!-- DEFINICION REPORTE DE CARGOS APLICADOS -->
+    <definition name="page.repcargosaplicados" extends="base.definition">
+          <put name="title" value="Reporte de Cargos Aplicados" />
+          <put name="contenido" value="../reportecargosaplicados.jsp" />
+          <put name="inc" value="../inc/catmovimiento.jsp" />
+    </definition> 
+        <!-- DEFINICION CAT MOVIMIENTOS -->
+    <definition name="page.catmovimiento" extends="base.definition">
+        <put name="title" value="Movimientos" />
+        <put name="contenido" value="../catmovimiento.jsp" />
+        <put name="inc" value="../inc/catmovimiento.jsp" />
+    </definition>
+    <!--DEFINICION ACLARACIONES PAGOS LIMPIEZA
+    <definition name="page.aclnPagosLimpieza" extends="base.definition">
+        <put name="title" value="Aclaraciones Pagos de Limpieza" />
+        <put name="contenido" value="../aclnPagosLimpieza.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition> -->
+    <!--DEFINICION ACLARACIONES PAGOS FOLIO CUENTA -->
+    <definition name="page.aclnPagosFolioCuenta" extends="base.definition">
+        <put name="title" value="Aclaraciones Pagos de Folios" />
+        <put name="contenido" value="../aclnPagosFolioCuenta.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+    <!--DEFINICION ACLARACIONES PAGOS ANTICIPADOS -->
+    <definition name="page.aclnPagosAnticipados" extends="base.definition">
+        <put name="title" value="Aclaraciones Pagos Anticipados" />
+        <put name="contenido" value="../aclnPagosAnticipados.jsp" />
+        <put name="inc" value="../inc/aclaraciones.jsp" />
+    </definition>
+	
+    <!--DEFINICION CALENDARIO COMERCIAL -->
+    <definition name="page.catComercialCalendar" extends="base.definition">
+        <put name="title" value="Calendario Comercial" />
+        <put name="contenido" value="../catComercialCalendar.jsp" />
+        <put name="inc" value="../inc/catComercialCalendar.jsp" />
+    </definition>
+
+    <!--DEFINICION CARATULA FACTURACION -->
+    <definition name="page.caratulaFacturacion" extends="base.definition">
+        <put name="title" value="Caratula de Facturación" />
+        <put name="contenido" value="../caratulaFacturacion.jsp" />
+        <put name="inc" value="../inc/caratulaFacturacion.jsp" />
+    </definition>
+    
+    <!-- DEFINICION DESHACER DESCUENTOS -->
+    <definition name="page.deshacerDescParc" extends="base.definition">
+        <put name="title" value="Deshacer Descuentos y Parcialidades" />
+        <put name="contenido" value="../deshacerDescParc.jsp" />
+        <put name="inc" value="../inc/deshacerDescParc.jsp" />
+    </definition>
+    
+    <!-- DEFINICION CANCELAR DESCUENTOS -->
+    <definition name="page.cancelarDescuentos" extends="base.definition">
+        <put name="title" value="Cancelación de Descuentos" />
+        <put name="contenido" value="../cancelarDescuentos.jsp" />
+        <put name="inc" value="../inc/cancelarDescuentos.jsp" />
+    </definition>
+    
+    <!-- DEFINICION CORRIGE DEUDA -->
+    <definition name="page.fixDue" extends="base.definition">
+        <put name="title" value="Dividir Movimientos" />
+        <put name="contenido" value="../corrigeSaldo.jsp" />
+        <put name="inc" value="../inc/corrigeSaldo.jsp" />
+    </definition>
+    
+    <!-- DEFINICION DESHACER PARCIALIDAD -->
+    <definition name="page.deshacerParcialidadCuenta" extends="base.definition">
+        <put name="title" value="Deshacer Parcialidades" />
+        <put name="contenido" value="../deshacerParcialidadCuenta.jsp" />
+        <put name="inc" value="../inc/deshacerParcialidadCuenta.jsp" />
+    </definition>
+	
+	<!--DEFINICION REPORTE AREA COMERCIAL -->
+    <definition name="page.areaComercialReport" extends="base.definition">
+        <put name="title" value="Reporte Area Comercial" />
+        <put name="contenido" value="../areaComercialReport.jsp" />
+        <put name="inc" value="../inc/areaComercialReport.jsp" />
+    </definition>
+
+    <!--DEFINICION CONSULTA FOLIOS FACTIBILIDAD -->
+    <definition name="page.conFoliosFactibilidad" extends="base.definition">
+        <put name="title" value="Consulta de Folios de Factibilidad" />
+        <put name="contenido" value="../conFoliosFactibilidad.jsp" />
+        <put name="inc" value="../inc/conFoliosFactibilidad.jsp" />
+    </definition>
+
+    <!--DEFINICION CONSULTA FOLIOS FACTIBILIDAD VIEW-->
+    <definition name="page.conFoliosFactibilidadView" extends="base.definition">
+        <put name="title" value="Consulta Documentos Factibilidad" />
+        <put name="contenido" value="../conFoliosFactibilidadView.jsp" />
+        <put name="inc" value="../inc/conFoliosFactibilidad.jsp" />
+    </definition>
+
+    <!--DEFINICION ALTA CORTE RECONEXION-->
+    <definition name="page.altacortereconexion" extends="base.definition">
+        <put name="title" value="Alta de Cortes y Reconexiones" />
+        <put name="contenido" value="../altacortereconexion.jsp" />
+        <put name="inc" value="../inc/altacortereconexion.jsp" />
+    </definition>
+
+    <!--DEFINICION RESULTADO ADMON REZAGO-->
+    <definition name="page.resultadoAdmonRezago" extends="base.definition">
+        <put name="title" value="Administración Rezago" />
+        <put name="contenido" value="../resultadoAdmonRezago.jsp" />
+        <put name="inc" value="../inc/admonRezago.jsp" />
+    </definition>
+    
+    <!--DEFINICION ADMON REZAGO-->
+    <definition name="page.admonRezago" extends="base.definition">
+        <put name="title" value="Administración Rezago" />
+        <put name="contenido" value="../admonRezago.jsp" />
+        <put name="inc" value="../inc/admonRezago.jsp" />
+    </definition>
+    
+    <!--DEFINICION APLAZAMIENTOS-->
+    <definition name="page.aplazamientos" extends="base.definition">
+        <put name="title" value="Administración Aplazamientos" />
+        <put name="contenido" value="../aplazamientos.jsp" />
+        <put name="inc" value="../inc/aplazamientos.jsp" />
+    </definition>
+    <!-- DEFINICION BUSQUEDA -->
+    <definition name="page.busqueda" extends="base.definition">
+        <put name="title" value="Busqueda" />
+        <put name="contenido" value="../busqueda.jsp" />
+        <put name="inc" value="../inc/busqueda.jsp" />
+    </definition>
+    <!-- DEFINICION DE QUEJAS -->
+    <definition name="page.quejas" extends="base.definition">
+        <put name="title" value="Quejas" />
+        <put name="contenido" value="../quejas.jsp" />
+        <put name="inc" value="../inc/quejas.jsp" />
+    </definition>
+    <!-- DEFINICION DE CAPTURA QUEJAS -->
+    <definition name="page.capturaQuejas" extends="base.definition">
+        <put name="title" value="Captura de Quejas" />
+        <put name="contenido" value="../capturaQuejas.jsp" />
+        <put name="inc" value="../inc/quejas.jsp" />
+    </definition>
+    <!-- DEFINICION DE ACTUALIZACION QUEJAS -->
+    <definition name="page.actualizaQuejas" extends="base.definition">
+        <put name="title" value="Actualización de Quejas" />
+        <put name="contenido" value="../actualizaQuejas.jsp" />
+        <put name="inc" value="../inc/quejas.jsp" />
+    </definition>
+    <!-- DEFINICION DE CALCULATION PARAMETERS -->
+    <definition name="page.calculationParams" extends="base.definition">
+        <put name="title" value="Parámetros de Cálculo" />
+        <put name="contenido" value="../calculationParams.jsp" />
+        <put name="inc" value="../inc/calculationParams.jsp" />
+    </definition>
+    <!-- DEFINICION DE EMERGENCIAS -->
+    <definition name="page.emergencias" extends="base.definition">
+        <put name="title" value="Emergencias" />
+        <put name="contenido" value="../emergencias.jsp" />
+        <put name="inc" value="../inc/emergencias.jsp" />
+    </definition>
+    <!-- DEFINICION DE CAPTURA EMERGENCIAS -->
+    <definition name="page.capturaEmergencias" extends="base.definition">
+        <put name="title" value="Captura de Emergencias" />
+        <put name="contenido" value="../capturaEmergencias.jsp" />
+        <put name="inc" value="../inc/emergencias.jsp" />
+    </definition>
+    <!-- DEFINICION DE ACTUALIZACION EMERGENCIAS -->
+    <definition name="page.actualizaEmergencias" extends="base.definition">
+        <put name="title" value="Actualización de Emergencias" />
+        <put name="contenido" value="../actualizaEmergencias.jsp" />
+        <put name="inc" value="../inc/emergencias.jsp" />
+    </definition>
+    <!-- DEFINICION DE CAT ANOMALIAS INFO -->
+    <definition name="page.catAnomaliesInfo" extends="base.definition">
+        <put name="title" value="Catálogo de Informacion Anomalias" />
+        <put name="contenido" value="../catAnomaliesInfo.jsp" />
+        <put name="inc" value="../inc/catAnomaliesInfo.jsp" />
+    </definition>
+    <!-- DEFINICION CAT TIPOS DE MEDIDORES -->
+    <definition name="page.cattipodemedidores" extends="base.definition">
+        <put name="title" value="Catalago de Tipo de Medidor" />
+        <put name="contenido" value="../catMeterTypes.jsp" />
+        <put name="inc" value="../inc/catMeterTypes.jsp" />
+    </definition>
+    <!-- DEFINICION DE MOTIVOS -->
+    <definition name="page.catpleadiscounts" extends="base.definition">
+        <put name="title" value="Motivos de Descuento" />
+        <put name="contenido" value="../catpleadiscounts.jsp" />
+        <put name="inc" value="../inc/catpleadiscounts.jsp" />
+    </definition> 
+    <!-- DEFINICION DE ACTUALIZACION DE MOTIVOS-->
+    <definition name="page.catpleadiscountsedit" extends="base.definition">
+        <put name="title" value="Motivos" />
+        <put name="contenido" value="../catpleadiscountsedit.jsp" />
+        <put name="inc" value="../inc/catpleadiscounts.jsp" />
+    </definition> 
+    <!-- DEFINICION CAT ESTATUS DE MEDIDORES -->
+    <definition name="page.catestatusdemedidores" extends="base.definition">
+        <put name="title" value="Catalago de Estatus de Medidor" />
+        <put name="contenido" value="../catMeterStatus.jsp" />
+        <put name="inc" value="../inc/catMeterStatus.jsp" />
+    </definition>
+        <!-- DEFINICION CAT MOTIVO CONDICIONAL-->
+    <definition name="page.catmotivocondicional" extends="base.definition">
+        <put name="title" value="Catalago de Motivo de Condicionamiento" />
+        <put name="contenido" value="../catConditionalMotive.jsp" />
+        <put name="inc" value="../inc/catConditionalMotive.jsp" />
+    </definition>
+     <!-- DEFINICION CAT MEDICION DE PRECIOS-->
+    <definition name="page.catpreciodemedidores" extends="base.definition">
+        <put name="title" value="Catalago de Precio de Medidor" />
+        <put name="contenido" value="../catMeterPrice.jsp" />
+        <put name="inc" value="../inc/catMeterPrice.jsp" />
+    </definition>
+    <!-- DEFINICION DE RAZON DE RECHAZO -->
+    <definition name="page.catreasonrejection" extends="base.definition">
+        <put name="title" value="Catalago de Razón de Rechazo" />
+        <put name="contenido" value="../catreasonrejection.jsp" />
+        <put name="inc" value="../inc/catreasonrejection.jsp" />
+    </definition> 
+    <!-- DEFINICION DE ACTUALIZACION DE RAZON DE RECHAZO-->
+    <definition name="page.catreasonrejectionedit" extends="base.definition">
+        <put name="title" value="Motivos" />
+        <put name="contenido" value="../catreasonrejectionedit.jsp" />
+        <put name="inc" value="../inc/catreasonrejection.jsp" />
+    </definition> 
+    <!-- DEFINICION DE TIPO DE ZONA RESIDENCIAL-->
+    <definition name="page.catresidentialzonetype" extends="base.definition">
+        <put name="title" value="Tipo de Zona Residencial" />
+        <put name="contenido" value="../catResidentialZoneType.jsp" />
+        <put name="inc" value="../inc/catResidentialZoneType.jsp" />
+    </definition> 
+    <!-- DEFINICION DE ACTUALIZACION DE TIPO DE ZONA RESIDENCIAL-->
+    <definition name="page.catresidentialzonetypeedit" extends="base.definition">
+        <put name="title" value="Tipo de Zona Residencial" />
+        <put name="contenido" value="../catResidentialZoneTypeEdit.jsp" />
+        <put name="inc" value="../inc/catResidentialZoneType.jsp" />
+    </definition> 
+    <!--DEFINICION CAT SUBSISTEMA-->
+    <definition name="page.catsubsistema" extends="base.definition">
+        <put name="title" value="Catalogo Subsistema" />
+        <put name="contenido" value="../catSubsistema.jsp" />
+        <put name="inc" value="../inc/catSubsistema.jsp" />
+    </definition> 
+    <!--DEFINICION CAT SECTORES-->
+    <definition name="page.catsector" extends="base.definition">
+        <put name="title" value="Catalogo Sector" />
+        <put name="contenido" value="../catSector.jsp" />
+        <put name="inc" value="../inc/catSector.jsp" />
+    </definition> 
+    <!--DEFINICION CAT MOTIVO CANCELACION-->
+    <definition name="page.catmotivocancelacion" extends="base.definition">
+        <put name="title" value="Catalogo Motivos de Cancelacion" />
+        <put name="contenido" value="../catMotivoCancelacion.jsp" />
+        <put name="inc" value="../inc/catMotivoCancelacion.jsp" />
+    </definition> 
+    <!-- DEFINICION ROLES -->
+    <definition name="page.catPaymentLocalization" extends="base.definition">
+        <put name="title" value="Catalogo de Localización de Pagos" />
+        <put name="contenido" value="../payLocalizations.jsp" />
+        <put name="inc" value="../inc/payLocalizations.jsp" />
+    </definition>
+    <!--DEFINICION AJUSTE FACTURA-->
+    <definition name="page.ajusteFactura" extends="base.definition">
+        <put name="title" value="Ajuste de Factura" />
+        <put name="contenido" value="../ajusteFactura.jsp" />
+        <put name="inc" value="../inc/ajusteFactura.jsp" />
+    </definition>
+     <!--DEFINICION FACTURA CLIENTE-->
+    <definition name="page.facturaCliente" extends="base.definition">
+        <put name="title" value="Facturacion de Clientes" />
+        <put name="contenido" value="../facturaCliente.jsp" />
+        <put name="inc" value="../inc/facturaCliente.jsp" />
+    </definition>
+      <definition name="page.catCreditCard" extends="base.definition">
+        <put name="title" value="Catalago de Tarjeta de Credito" />
+        <put name="contenido" value="../catCreditCard.jsp" />
+        <put name="inc" value="../inc/catCreditCard.jsp" />
+    </definition><!-- DEFINICION DE ACTUALIZACION DE TRAJETA DE CREDITO -->
+    <definition name="page.actualizacionCreditCard" extends="base.definition">
+        <put name="title" value="Actualización de Tarjeta de Credito" />
+        <put name="contenido" value="../actualizacionCreditCard.jsp" />
+        <put name="inc" value="../inc/catCreditCard.jsp" />
+    </definition>
+    <!-- DEFINICION DE captura DE TRAJETA DE CREDITO -->
+    <definition name="page.CapturaCatCreditCard" extends="base.definition">
+        <put name="title" value="Captura de Tarjeta de Credito" />
+        <put name="contenido" value="../CapturaCatCreditCard.jsp" />
+        <put name="inc" value="../inc/catCreditCard.jsp" />
+    </definition>
+    <definition name="page.catMeters" extends="base.definition">
+        <put name="title" value="Catalago Medidores" />
+        <put name="contenido" value="../catMeters.jsp" />
+        <put name="inc" value="../inc/catMeters.jsp" />
+    </definition><!-- DEFINICION DE ACTUALIZACION DE MEDIDORES -->
+    <definition name="page.actualizaMedidor" extends="base.definition">
+        <put name="title" value="Actualización de Medidores" />
+        <put name="contenido" value="../actualizaMedidor.jsp" />
+        <put name="inc" value="../inc/catMeters.jsp" />
+    </definition>
+    <!-- DEFINICION DE CAPTURA DE TRAJETA DE CREDITO -->
+    <definition name="page.CapturaMedidor" extends="base.definition">
+        <put name="title" value="Captura de Medidor" />
+        <put name="contenido" value="../CapturaMedidor.jsp" />
+        <put name="inc" value="../inc/catMeters.jsp" />
+    </definition>
+
+    <!--DEFINICION TDC TARJETA DE CREDITO MENU-->
+    <definition name="page.tdcMenu" extends="base.definition">
+        <put name="title" value="Menú TDC Pagos Automaticos" />
+        <put name="contenido" value="../tdcPrincipal.jsp" />
+        <put name="inc" value="../inc/tdcPrincipal.jsp" />
+    </definition>
+    <!--DEFINICION TDC TARJETA DE CREDITO REPORTE-->
+    <definition name="page.tdcReporte" extends="base.definition">
+        <put name="title" value="Reporte de Tarjeta de Credito" />
+        <put name="contenido" value="../tdcReporte.jsp" />
+        <put name="inc" value="../inc/tdcReporte.jsp" />
+    </definition>
+    <!--DEFINICION TDC TARJETA DE CREDITO GENERACION-->
+    <definition name="page.tdcGeneracion" extends="base.definition">
+        <put name="title" value="Generación de texto" />
+        <put name="contenido" value="../tdcGeneracion.jsp" />
+        <put name="inc" value="../inc/tdcGeneracion.jsp" />
+    </definition>
+    <!--DEFINICION TDC TARJETA DE CREDITO GENERACION-->
+    <definition name="page.tdcReactivar" extends="base.definition">
+        <put name="title" value="Reactivar cuentas" />
+        <put name="contenido" value="../tdcReactivar.jsp" />
+        <put name="inc" value="../inc/tdcReactivar.jsp" />
+    </definition>
+    <!--DEFINICION TDC TARJETA DE CREDITO RENOMBRAR-->
+    <definition name="page.tdcRenombrar" extends="base.definition">
+        <put name="title" value="Renombrar Archivos" />
+        <put name="contenido" value="../tdcRenombrar.jsp" />
+        <put name="inc" value="../inc/tdcRenombrar.jsp" />
+    </definition>
+    <!--DEFINICION TDC TARJETA DE CREDITO APLICAR-->
+    <definition name="page.tdcAplicar" extends="base.definition">
+        <put name="title" value="Aplicación de Archivos" />
+        <put name="contenido" value="../tdcAplicar.jsp" />
+        <put name="inc" value="../inc/tdcAplicar.jsp" />
+    </definition>
+    <!--DEFINICION REIMPRESION NOTA DE CREDITO-->
+    <definition name="page.reImpresionCreditNote" extends="base.definition">
+        <put name="title" value="Reimpresión de Notas de Crédito"/>
+        <put name="contenido" value="../reImpresionCreditNote.jsp" />
+        <put name="inc" value="../inc/reImpresionCreditNote.jsp" />
+    </definition>
+    
+    <!--DEFINICION TDC APLICAR RESULTADO RESPUESTA COBRO-->
+    <definition name="page.tdcAplicarRespRc" extends="base.definition">
+        <put name="title" value="Aplicación de Respuesta de Cobro" />
+        <put name="contenido" value="../tdcAplicarRespRc.jsp" />
+        <put name="inc" value="../inc/tdcAplicarRespRc.jsp" />
+    </definition>
+
+    <!--DEFINICION TDC APLICAR RESULTADO RESPUESTA LIQUIDACION-->
+    <definition name="page.tdcAplicarRespLq" extends="base.definition">
+        <put name="title" value="Aplicación de Respuesta de Liquidación" />
+        <put name="contenido" value="../tdcAplicarRespLq.jsp" />
+        <put name="inc" value="../inc/tdcAplicarRespLq.jsp" />
+    </definition>
+    
+    <definition name="page.reporteSAT" extends="base.definition">
+        <put name="title" value="Reporte para SAT" />
+        <put name="contenido" value="../reporteSAT.jsp" />
+        <put name="inc" value="../inc/reporteSAT.jsp" />
+    </definition>
+    
+     <definition name="page.userXRoles" extends="base.definition">
+        <put name="title" value="Catalogo Usuarios por Roles" />
+        <put name="contenido" value="../userXRoles.jsp" />
+        <put name="inc" value="../inc/userXRoles.jsp" />
+    </definition>
+    
+     <definition name="page.permisos" extends="base.definition">
+        <put name="title" value="Permisos para Roles" />
+        <put name="contenido" value="../permisos.jsp" />
+        <put name="inc" value="../inc/permisos.jsp" />
+    </definition>
+    
+    <definition name="page.catFacturaSistema" extends="base.definition">
+        <put name="title" value="Catalago Datos del Sistema para Facturas" />
+        <put name="contenido" value="../catFacturaSistema.jsp" />
+        <put name="inc" value="../inc/catFacturaSistema.jsp" />
+    </definition>
+    
+    <!-- DEFINICION SERIES FOLIOS  -->
+    <definition name="page.catSeriesFolios" extends="base.definition">
+        <put name="title" value="Catalogo Series y Folios" />
+        <put name="contenido" value="../catSeriesFolios.jsp" />
+        <put name="inc" value="../inc/catSeriesFolios.jsp" />
+    </definition>
+     
+    <!-- DEFINICION GENERACION LAYOUT  -->
+    <definition name="page.generacionLayout" extends="base.definition">
+        <put name="title" value="Generacion de Archivos Banorte" />
+        <put name="contenido" value="../generacionLayout.jsp" />
+        <put name="inc" value="../inc/generacionLayout.jsp" />
+    </definition>
+    
+    <!-- DEFINICION CARGA DE FACTORES DE CORRECCION -->
+    <definition name="page.cargaFactores" extends="base.definition">
+        <put name="title" value="Carga de Factores de Correccion" />
+        <put name="contenido" value="../cargaFactores.jsp" />
+        <put name="inc" value="../inc/cargaFactores.jsp" />
+    </definition>
+    
+    <definition name="page.reporteDescMensual" extends="base.definition">
+        <put name="title" value="Reporte Descuento Mensual" />
+        <put name="contenido" value="../reporteDescMensual.jsp" />
+        <put name="inc" value="../inc/reporteDescMensual.jsp" />
+    </definition>
+    
+     <!--DEFINICION DE CATALOGO DE UNIDAD DE MEDIDA-->
+    <definition name="page.catConceptUnit" extends="base.definition">
+        <put name="title" value="Catálogo Unidad de Medida" />
+        <put name="contenido" value="../catConceptUnit.jsp" />
+        <put name="inc" value="../inc/conceptUnit.jsp" />
+    </definition>
+    
+     <!--DEFINICION DE CATALOGO DE UNIDAD DE MEDIDA-->
+    <definition name="page.catPaymentType" extends="base.definition">
+        <put name="title" value="Catálogo tipo de pago" />
+        <put name="contenido" value="../catPaymentType.jsp" />
+        <put name="inc" value="../inc/catPaymentType.jsp" />
+    </definition>
+    <!--DEFINICION CONCEPTOS CATALOGO DE PAGOSTIPO-->
+        <definition name="page.catPayType" extends="base.definition">
+        <put name="title" value="Catálogo Tipo de pago" />
+        <put name="contenido" value="../catPayType.jsp" />
+        <put name="inc" value="../inc/cPayType.jsp" />
+    </definition>
+    
+    <definition name="page.enviaCorreos" extends="base.definition">
+        <put name="title" value="Correos" />
+        <put name="contenido" value="../EnviaCorreos.jsp" />
+        <put name="inc" value="../inc/enviaCorreos.jsp" />
+    </definition>
+    
+    <definition name="page.enviaCFDI" extends="base.definition">
+        <put name="title" value="Enviar CFDI" />
+        <put name="contenido" value="../enviaCFDI.jsp" />
+        <put name="inc" value="../inc/enviaCFDI.jsp" />
+    </definition>
+    
+     <!-- DEFINICION CONF CFDI -->
+    <definition name="page.confCfdi" extends="base.definition">
+        <put name="title" value="Configuracion de servicio de timbrado CFDI" />
+        <put name="contenido" value="../confCfdi.jsp" />
+        <put name="inc" value="../inc/confCfdi.jsp" />
+    </definition>
+    
+    <definition name="page.timbradoPagos" extends="base.definition">
+        <put name="title" value="Timbrado Pagos" />
+        <put name="contenido" value="../TimbradoPagos.jsp" />
+        <put name="inc" value="../inc/TimbradoPagos.jsp" />
+    </definition>
+    
+    <!-- DEFINICION ESTATUS DE UUID -->
+    <definition name="page.uuidStatus" extends="base.definition">
+        <put name="title" value="Estaus de UUID" />
+        <put name="contenido" value="../uuidStatus.jsp" />
+        <put name="inc" value="../inc/uuidStatus.jsp" />
+    </definition>
+    
+    <definition name="page.registroEntrega" extends="base.definition">
+        <put name="title" value="Registro de Entrega de Recibos" />
+        <put name="contenido" value="../registroEntrega.jsp" />
+        <put name="inc" value="../inc/registroEntrega.jsp" />
+    </definition>
+    
+    <!--DEFINICION ENTREGAS MAP POPUP -->
+    <definition name="page.registroEntregaMap" extends="base.definitionPopUp">
+        <put name="title" value="Mapa de Registro de Entrega de Recibos" />
+        <put name="contenido" value="/registroEntregaMap.jsp"/>
+        <put name="inc" value="../inc/registroEntrega.jsp" />
+    </definition>
+    
+    <!-- Consecutivo Facturas-->
+    <definition name="page.consecutivoFacturas" extends="base.definition">
+        <put name="title" value="Consecutivo de Facturas" />
+        <put name="contenido" value="../consecutivoFacturas.jsp" />
+        <put name="inc" value="../inc/consecutivoFacturas.jsp" />
+    </definition>
+    
+    <!-- DEFINICION DE DASHBOARD INDEX -->
+    <definition name="page.dashboardIndex" extends="base.definition">
+		<put name="title" value="Dashboard Index" />
+        <put name="contenido" value="../dashboardIndex.jsp" />
+        <put name="inc" value="../inc/dashboardIndex.jsp" />
+    </definition>
+    
+    <!-- DEFINICION DE DASHBOARD MEDICION -->
+    <definition name="page.dashboardMedicion" extends="base.definition">
+        <put name="title" value="Dashboard Medición" />
+        <put name="contenido" value="../dashboardMedicion.jsp" />
+        <put name="inc" value="../inc/dashboardMedicion.jsp" />
+    </definition>
+    
+</tiles-definitions>

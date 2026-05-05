@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<file-systems VERSION="3.4.0.Final-v20130327-0606-B69"
+ application-name="SIGEJBOSS" model-entity="FileSystems" workspace-home="./Web/www/WEB-INF">
+ <file-system NAME="WEB-INF" location="%workspace.home%" model-entity="FileSystemFolder"/>
+ <file-system NAME="WEB-ROOT" info="Content-Type=Web"
+  location="%workspace.home%/.." model-entity="FileSystemFolder"/>
+ <file-system NAME="src" location="%workspace.home%/../../src" model-entity="FileSystemFolder"/>
+ <file-system NAME="lib" location="%workspace.home%/lib" model-entity="FileSystemFolder"/>
+ <file-system NAME="lib-common-annotations.jar" info="hidden=yes"
+  location="%workspace.home%/lib/common-annotations.jar" model-entity="FileSystemJar"/>
+ <file-system NAME="lib-commons-beanutils.jar" info="hidden=yes"
+  location="%workspace.home%/lib/commons-beanutils.jar" model-entity="FileSystemJar"/>
+ <file-system NAME="lib-commons-codec-1.4.jar" info="hidden=yes"
+  location="%workspace.home%/lib/commons-codec-1.4.jar" model-entity="FileSystemJar"/>
+ <file-system NAME="lib-commons-collections.jar" info="hidden=yes"
+  location="%workspace.home%/lib/commons-collections.jar" model-entity="FileSystemJar"/>
+ <file-system NAME="lib-commons-digester.jar" info="hidden=yes"
+  location="%workspace.home%/lib/commons-digester.jar" model-entity="FileSystemJar"/>
+ <file-system NAME="lib-commons-fileupload.jar" info="hidden=yes"
+  location="%workspace.home%/lib/commons-fileupload.jar" model-entity="FileSystemJar"/>
+ <file-system NAME="lib-commons-lang.jar" info="hidden=yes"
+  location="%workspace.home%/lib/commons-lang.jar" model-entity="FileSystemJar"/>
+ <file-system NAME="lib-commons-logging.jar" info="hidden=yes"
+  location="%workspace.home%/lib/commons-logging.jar" model-entity="FileSystemJar"/>
+ <file-system NAME="lib-commons-ssl.jar" info="hidden=yes"
+  location="%workspace.home%/lib/commons-ssl.jar" model-entity="FileSystemJar"/>
+ <file-system NAME="lib-commons-validator.jar" info="hidden=yes"
+  location="%workspace.home%/lib/commons-validator.jar" model-entity="FileSystemJar"/>
+ <file-system NAME="lib-jakarta-oro.jar" info="hidden=yes"
+  location="%workspace.home%/lib/jakarta-oro.jar" model-entity="FileSystemJar"/>
+ <file-system NAME="lib-jdom.jar" info="hidden=yes"
+  location="%workspace.home%/lib/jdom.jar" model-entity="FileSystemJar"/>
+ <file-system NAME="lib-jstl.jar" info="hidden=yes"
+  location="%workspace.home%/lib/jstl.jar" model-entity="FileSystemJar"/>
+ <file-system NAME="lib-log4j-1.2.8.jar" info="hidden=yes"
+  location="%workspace.home%/lib/log4j-1.2.8.jar" model-entity="FileSystemJar"/>
+ <file-system NAME="lib-mail.jar" info="hidden=yes"
+  location="%workspace.home%/lib/mail.jar" model-entity="FileSystemJar"/>
+ <file-system NAME="lib-ojdbc6.jar" info="hidden=yes"
+  location="%workspace.home%/lib/ojdbc6.jar" model-entity="FileSystemJar"/>
+ <file-system NAME="lib-servlet.jar" info="hidden=yes"
+  location="%workspace.home%/lib/servlet.jar" model-entity="FileSystemJar"/>
+ <file-system NAME="lib-standard.jar" info="hidden=yes"
+  location="%workspace.home%/lib/standard.jar" model-entity="FileSystemJar"/>
+ <file-system NAME="lib-struts-legacy.jar" info="hidden=yes"
+  location="%workspace.home%/lib/struts-legacy.jar" model-entity="FileSystemJar"/>
+ <file-system NAME="lib-struts.jar" info="hidden=yes"
+  location="%workspace.home%/lib/struts.jar" model-entity="FileSystemJar"/>
+ <web SERVLET_VERSION="2.3" model-entity="JstWeb" model-path="/web.xml">
+  <module URI="/WEB-INF/struts-config.xml" model-entity="JstWebModule"
+   model-path="/struts-config.xml" src="src" web-root="WEB-ROOT"/>
+ </web>
+</file-systems>

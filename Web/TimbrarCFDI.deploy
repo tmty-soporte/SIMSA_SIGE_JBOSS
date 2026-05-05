@@ -1,0 +1,66 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<simple-archive-deployment nselem="simple-archive-deployment" class="oracle.jdeveloper.deploy.jar.ArchiveProfile" xmlns="http://xmlns.oracle.com/jdeveloper/101303/deploy/jar">
+   <archiveOptions>
+      <additionalManifests/>
+      <compressed>false</compressed>
+      <hasManifest>true</hasManifest>
+      <mainClass>com.tecmty.util.TimbrarCFDI</mainClass>
+   </archiveOptions>
+   <fileGroups>
+      <groups>
+         <Item class="oracle.jdeveloper.deploy.common.PackagingFileGroup" internalName="project-output">
+            <contributors>
+               <Item type="2"/>
+               <Item type="7"/>
+               <Item type="1">
+                  <location path="../Librerias/kxml2-2.3.0.jar" jar-entry=""/>
+               </Item>
+               <Item type="1">
+                  <location path="../../../jdevstudiobase10133/webservices/lib/commons-logging.jar" jar-entry=""/>
+               </Item>
+               <Item type="1">
+                  <location path="../../../jdevstudiobase10133/webservices/lib/commons-logging.jar" jar-entry=""/>
+               </Item>
+               <Item type="1">
+                  <location path="../Librerias/kxml2-2.3.0.jar" jar-entry=""/>
+               </Item>
+               <Item type="1">
+                  <location path="../../../Users/tecnolag03/Desktop/ojdbc6.jar" jar-entry=""/>
+               </Item>
+            </contributors>
+            <displayName>Project Output</displayName>
+            <filters>
+               <rules>
+                  <Item type="0" pattern="Web.cdi"/>
+                  <Item type="1" pattern="**/CVS/"/>
+                  <Item type="1" pattern="**.cdi"/>
+                  <Item type="1" pattern="**.contrib"/>
+                  <Item type="1" pattern="**.keep"/>
+                  <Item type="1" pattern="**.rvi"/>
+                  <Item type="1" pattern=".jsps/"/>
+                  <Item type="1" pattern=".tags/"/>
+                  <Item type="1" pattern=".dtags/"/>
+                  <Item type="1" pattern="**/*.jht"/>
+                  <Item type="1" pattern="**/*.jjt"/>
+                  <Item type="1" pattern="**/*.jxt"/>
+                  <Item type="0" pattern="**"/>
+               </rules>
+            </filters>
+            <targetWithinJar/>
+         </Item>
+      </groups>
+   </fileGroups>
+   <jarURL path="deploy/TimbrarCFDI.jar"/>
+   <profileDeps>
+      <Item>
+         <pathInEar class="java.lang.String"/>
+         <profileURL path="www/WEB-INF/lib/standard.jar"/>
+         <projectURL path="Web.jpr"/>
+      </Item>
+      <Item>
+         <pathInEar class="java.lang.String"/>
+         <profileURL path="www/WEB-INF/lib/struts.jar"/>
+         <projectURL path="Web.jpr"/>
+      </Item>
+   </profileDeps>
+</simple-archive-deployment>

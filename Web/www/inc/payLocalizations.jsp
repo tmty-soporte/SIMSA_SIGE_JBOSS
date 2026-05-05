@@ -1,0 +1,1 @@
+  <script language="javaScript" src="js/payLocalizations.js" type="text/javascript"></script>

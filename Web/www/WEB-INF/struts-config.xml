@@ -1,0 +1,972 @@
+<?xml version="1.0" encoding="windows-1252" ?>
+<!DOCTYPE struts-config PUBLIC "-//Apache Software Foundation//DTD Struts Configuration 1.1//EN" "http://jakarta.apache.org/struts/dtds/struts-config_1_1.dtd">
+<struts-config>
+ <form-beans>
+  <form-bean name="ConfCfdiForm" type="com.tecmty.struts.form.ConfCfdiForm"/>
+  <form-bean name="catConceptUnitForm" type="com.tecmty.struts.form.CatConceptUnitForm"/>
+  <form-bean name="catPayTypeForm" type="com.tecmty.struts.form.CatPayTypeForm"/>
+  <form-bean name="catPaymentTypeForm" type="com.tecmty.struts.form.CatPaymentTypeForm"/>
+  <form-bean name="CatTipoFacturacionForm" type="com.tecmty.struts.form.CatTipoFacturacionForm"/>
+  <form-bean name="admonRezagoForm" type="com.tecmty.struts.form.AdmonRezagoForm"/>
+  <form-bean name="altaCorteReconexionForm" type="com.tecmty.struts.form.AltaCorteReconexionForm"/>
+  <form-bean name="conFoliosFactForm" type="com.tecmty.struts.form.ConFoliosFactForm"/>
+  <form-bean name="lecturesSummaryForm" type="com.tecmty.struts.form.LecturesSummaryForm"/>
+  <form-bean name="areaComercialReportForm" type="com.tecmty.struts.form.AreaComercialReportForm"/>
+  <form-bean name="caratulaFacturacionForm" type="com.tecmty.struts.form.CaratulaFacturacionForm"/>
+  <form-bean name="ordenaRutasForm" type="com.tecmty.struts.form.OrdenaRutasForm"/>
+  <form-bean name="generarEntregaForm" type="com.tecmty.struts.form.GenerarEntregaForm"/>
+  <form-bean name="lecturesForm" type="com.tecmty.struts.form.LecturesForm"/>
+  <form-bean name="loginForm" type="com.tecmty.struts.form.LoginForm"/>
+  <form-bean name="changepassForm" type="com.tecmty.struts.form.LoginForm"/>
+  <form-bean name="settingsForm" type = "com.tecmty.struts.form.LoginForm" />
+  <form-bean name="userForm" type="com.tecmty.struts.form.UserForm"/>
+  <form-bean name="catRangosForm" type="com.tecmty.struts.form.CatRangosForm"/>
+  <form-bean name="applicationsForm" type="com.tecmty.struts.form.ApplicationsForm"/>
+  <form-bean name="modulesForm" type="com.tecmty.struts.form.ModulesForm"/>
+  <form-bean name="screensForm" type="com.tecmty.struts.form.ScreensForm"/>
+  <form-bean name="functionalitiesForm" type="com.tecmty.struts.form.FunctionalitiesForm"/>
+  <form-bean name="typePermissionsForm" type="com.tecmty.struts.form.TypePermissionsForm"/>
+  <form-bean name="funcxPermissionsForm" type="com.tecmty.struts.form.FuncxPermissionsForm"/>
+  <form-bean name="permissionsForm" type="com.tecmty.struts.form.PermissionsForm"/>
+  <form-bean name="catGirosForm" type="com.tecmty.struts.form.CatGirosForm"/>
+  <form-bean name="catObservacionPredForm" type="com.tecmty.struts.form.CatObservacionPredForm"/>
+  <form-bean name="inspectionsForm" type="com.tecmty.struts.form.InspectionsForm"/>
+  <form-bean name="micromedicionForm" type="com.tecmty.struts.form.MicromedicionForm"/>
+  <form-bean name="catResultsForm" type="com.tecmty.struts.form.CatResultsForm"/>
+  <form-bean name="subSecForm" type="com.tecmty.struts.form.SubSecForm"/>
+  <form-bean name="rolesForm" type="com.tecmty.struts.form.RolesForm"/>
+  <form-bean name="clientesForm" type="com.tecmty.struts.form.ClientesForm"/>
+  <form-bean name="catanomaliasForm" type="com.tecmty.struts.form.CatAnomaliasForm"/>
+  <form-bean name="catmedidoresForm" type="com.tecmty.struts.form.CatMarcaMedidoresForm"/>
+  <form-bean name="precioCancelacionContratoForm" type="com.tecmty.struts.form.PrecioCancelacionContratoForm"/>
+  <form-bean name="cattipoclientesForm" type="com.tecmty.struts.form.CatTipoClientesForm"/>
+  <form-bean name="catclaseclientesForm" type="com.tecmty.struts.form.CatClaseClientesForm"/>
+  <form-bean name="acclookupForm" type="com.tecmty.struts.form.AccLookUpForm"/>
+  <form-bean name="follookupForm" type="com.tecmty.struts.form.FolLookUpForm"/>
+  <form-bean name="conlookupForm" type="com.tecmty.struts.form.ConLookUpForm"/>
+  <form-bean name="cattrabajoForm" type="com.tecmty.struts.form.CatTrabajoForm"/>
+  <form-bean name="catdiametrosForm" type="com.tecmty.struts.form.CatDiametrosForm"/>
+  <form-bean name="catmovimientoForm" type="com.tecmty.struts.form.CatMovimientoForm"/>
+  <form-bean name="catconceptosForm" type="com.tecmty.struts.form.CatConceptosForm"/>
+  <form-bean name="catconceptosGruposForm" type="com.tecmty.struts.form.CatConceptosGruposForm"/>
+  <form-bean name="CatDepartamentosForm" type="com.tecmty.struts.form.CatDepartamentosForm"/>
+  <form-bean name="CatTipoCalleForm" type="com.tecmty.struts.form.CatTipoCalleForm"/>
+  <form-bean name="CatTipoInterioresForm" type="com.tecmty.struts.form.CatTipoInterioresForm"/>
+  <form-bean name="CatTituloTrabajoForm" type="com.tecmty.struts.form.CatTituloTrabajoForm"/>
+  <form-bean name="catalmacenesForm" type="com.tecmty.struts.form.CatAlmacenesForm"/>
+  <form-bean name="catarticulosForm" type="com.tecmty.struts.form.CatArticulosForm"/>
+  <form-bean name="medidoresForm" type="com.tecmty.struts.form.MedidoresForm"/>
+  <form-bean name="metlookupForm" type="com.tecmty.struts.form.MetLookUpForm"/>
+  <form-bean name="catinsenForm" type="com.tecmty.struts.form.CatInsenForm"/>
+  <form-bean name="cobrosForm" type="com.tecmty.struts.form.CobrosForm"/>
+  <form-bean name="clnlookupForm" type="com.tecmty.struts.form.ClnLookUpForm"/>
+  <form-bean name="cashdeskForm" type="com.tecmty.struts.form.CashDeskForm"/>
+  <form-bean name="catdescuentosForm" type="com.tecmty.struts.form.CatDescuentosForm"/>
+  <form-bean name="descuentosxconceptosForm" type="com.tecmty.struts.form.DescuentosxConceptosForm"/>
+  <form-bean name="serviciosForm" type="com.tecmty.struts.form.ServiciosForm"/>
+  <form-bean name="inspectionsMetersMicro" type="com.tecmty.struts.form.InspectionsMetersMicroForm"/>
+  <form-bean name="corteparcialForm" type="com.tecmty.struts.form.CorteParcialForm"/>
+  <form-bean name="certnoadeudoForm" type="com.tecmty.struts.form.CertNoAdeudoForm"/>
+  <form-bean name="factibilidadForm" type="com.tecmty.struts.form.FactibilidadForm"/>
+  <form-bean name="otroscargosForm" type="com.tecmty.struts.form.OtrosCargosForm"/>
+  <form-bean name="generacioncontratoForm" type="com.tecmty.struts.form.GeneracionContratoForm"/>
+  <form-bean name="catestudiosocecForm" type="com.tecmty.struts.form.CatEstudioSocEcForm"/>
+  <form-bean name="cajaexternaForm" type="com.tecmty.struts.form.CajaExternaForm"/>
+  <form-bean name="CatResidencialZoneForm" type="com.tecmty.struts.form.CatColoniasForm"/>
+  <form-bean name="CatColoniasForm" type="com.tecmty.struts.form.CatColoniasForm"/>
+  <form-bean name="catLecturistasForm" type="com.tecmty.struts.form.CatLecturistasForm"/>
+  <form-bean name="altaContratoForm" type="com.tecmty.struts.form.AltaContratoForm"/>
+  <form-bean name="admonserviciosForm" type="com.tecmty.struts.form.AdmonServiciosForm"/>
+  <form-bean name="corteCajaForm" type="com.tecmty.struts.form.CorteCajaForm"/>
+  <form-bean name="revisioncorteparcialForm" type="com.tecmty.struts.form.RevisionCorteParcialForm"/>
+  <form-bean name="CatNivelesDescuentosUsuariosForm" type="com.tecmty.struts.form.CatNivelesDescuentosUsuariosForm"/>
+  <form-bean name="CatNivelesDescuentosForm" type="com.tecmty.struts.form.CatNivelesDescuentosForm"/>
+  <form-bean name="aclaracionesForm" type="com.tecmty.struts.form.AclaracionesForm"/>
+  <form-bean name="lotesForm" type="com.tecmty.struts.form.LotesForm"/>
+  <form-bean name="admoncuentasForm" type="com.tecmty.struts.form.AdmonCuentasForm"/>
+  <form-bean name="cancelaCobroForm" type="com.tecmty.struts.form.CancelaCobroForm"/>
+  <form-bean name="despachosForm" type="com.tecmty.struts.form.DespachosForm"/>
+  <form-bean name="cataccionesForm" type="com.tecmty.struts.form.CatAccionesForm"/>
+  <form-bean name="catbuildersForm" type="com.tecmty.struts.form.CatBuildersForm"/>
+  <form-bean name="domicializacionReciboForm" type="com.tecmty.struts.form.DomicializacionReciboForm"/>
+  <form-bean name="domiciliacionForm" type="com.tecmty.struts.form.DomiciliacionForm"/>
+  <form-bean name="generarRutasForm"  type="com.tecmty.struts.form.GenerarRutasForm"/>
+  <form-bean name="descuentosForm" type="com.tecmty.struts.form.DescuentosForm"/>
+  <form-bean name="reporteCorteCajeraForm"  type="com.tecmty.struts.form.ReporteCorteCajeraForm"/>
+  <form-bean name="reporteCorteUbicacionForm"  type="com.tecmty.struts.form.ReporteCorteUbicacionForm"/>
+  <form-bean name="cambioNombreCuentaForm"  type="com.tecmty.struts.form.CambioNombreCuentaForm"/>
+  <form-bean name="ligarCuentasLotesForm"  type="com.tecmty.struts.form.LigarCuentasLotesForm"/>
+  <form-bean name="lotesListForm"  type="com.tecmty.struts.form.LotesListForm"/>
+  <form-bean name="parcializarForm"  type="com.tecmty.struts.form.ParcializarForm"/>
+  <form-bean name="reImpresionForm"  type="com.tecmty.struts.form.ReImpresionForm"/>
+  <form-bean name="generaPDFForm"  type="com.tecmty.struts.form.GeneraPDFForm"/>
+  <form-bean name="cancelarCuentaForm"  type="com.tecmty.struts.form.CancelarCuentaForm"/>
+  <form-bean name="catPrecioConceptoForm" type="com.tecmty.struts.form.CatPrecioConceptoForm"/>
+  <form-bean name="generaReporteParcialidadForm" type="com.tecmty.struts.form.GeneraReporteParcialidadForm"/>
+  <form-bean name="reporteCajaExternaForm" type="com.tecmty.struts.form.ReporteCajaExternaForm"/>
+  <form-bean name="reporteCajaExternaDetForm" type="com.tecmty.struts.form.ReporteCajaExternaDetForm"/>
+  <form-bean name="historiasAutomaticasForm" type="com.tecmty.struts.form.HistoriasAutomaticasForm"/>
+  <form-bean name="retencionCuentaForm" type="com.tecmty.struts.form.RetencionCuentaForm"/>
+  <form-bean name="condicionaCuentaForm" type="com.tecmty.struts.form.CondicionaCuentaForm"/>
+  <form-bean name="juridicoForm" type="com.tecmty.struts.form.JuridicoForm"/>
+  <form-bean name="catHouseTypeForm" type="com.tecmty.struts.form.CatHouseTypeForm"/>
+  <form-bean name="catClaseFugaForm" type="com.tecmty.struts.form.CatClaseFugaForm"/>
+  <form-bean name="catTipoTelefonoForm" type="com.tecmty.struts.form.CatTipoTelefonoForm"/>
+  <form-bean name="tecnicosForm" type="com.tecmty.struts.form.TecnicosForm"/>
+  <form-bean name="catTipoNotificacionForm" type="com.tecmty.struts.form.CatTipoNotificacionForm"/>
+   <form-bean name="catOrigenFugaForm" type="com.tecmty.struts.form.CatOrigenFugaForm"/>
+   <form-bean name="catCallTypeForm" type="com.tecmty.struts.form.CatCallTypeForm"/>
+   <form-bean name="catCircuitForm" type="com.tecmty.struts.form.catCircuitForm"/>   
+   <form-bean name="catComplaintTypeForm" type="com.tecmty.struts.form.CatComplaintTypeForm"/>
+   <form-bean name="catComplaintType2Form" type="com.tecmty.struts.form.CatComplaintType2Form"/>
+   <form-bean name="catTipoFugaForm" type="com.tecmty.struts.form.CatTipoFugaForm"/>
+  <form-bean name="catComercialCalendarForm" type="com.tecmty.struts.form.CatComercialCalendarForm"/>
+  <form-bean name="deshacerDiscParcForm" type="com.tecmty.struts.form.DeshacerDiscParcForm"/>
+  <form-bean name="UndoParcialityForm" type="com.tecmty.struts.form.UndoParcialityForm"/>
+  <form-bean name="cancelaCobroFolForm" type="com.tecmty.struts.form.CancelaCobroFolForm"/>
+  <form-bean name="cancelarDescuentosForm" type="com.tecmty.struts.form.CancelarDescuentosForm"/>
+  <form-bean name="fixDueForm" type="com.tecmty.struts.form.FixDueForm"/>
+  <form-bean name="aplazamientosForm" type="com.tecmty.struts.form.AplazamientosForm"/>
+  <form-bean name="busquedaForm" type="com.tecmty.struts.form.BusquedaForm"/>
+  <form-bean name="quejasForm" type="com.tecmty.struts.form.QuejasForm"/>
+  <form-bean name="emergenciasForm" type="com.tecmty.struts.form.EmergenciasForm"/>
+  <form-bean name="catRatesForm" type="com.tecmty.struts.form.CatRatesForm"/>
+  <form-bean name="calculationParamsForm" type="com.tecmty.struts.form.CalculationParametersForm"/>
+  <form-bean name="catAnomaliesInfoForm" type="com.tecmty.struts.form.CatAnomaliesInfoForm"/>
+  <form-bean name="catMeterTypesForm" type="com.tecmty.struts.form.CatMeterTypesForm"/>
+  <form-bean name="catPleaDiscountsForm" type="com.tecmty.struts.form.CatPleaDiscountsForm"/>
+  <form-bean name="catReasonRejectionForm" type="com.tecmty.struts.form.CatReasonRejectionForm"/>
+  <form-bean name="catResidentialZoneTypeForm" type="com.tecmty.struts.form.CatResidentialZoneTypeForm"/>
+  <form-bean name="catMeterStatusForm" type="com.tecmty.struts.form.CatMeterStatusForm"/>
+  <form-bean name="catConditionalMotiveForm" type="com.tecmty.struts.form.CatConditionalMotiveForm"/>
+  <form-bean name="catMeterPriceForm" type="com.tecmty.struts.form.CatMeterPriceForm"/>
+  <form-bean name="catSubsistemaForm" type="com.tecmty.struts.form.CatSubsistemaForm"/>
+  <form-bean name="catSectorForm" type="com.tecmty.struts.form.CatSectorForm"/>
+  <form-bean name="catMotivoCancelacionForm" type="com.tecmty.struts.form.CatMotivoCancelacionForm"/>
+  <form-bean name="catPaymentLocalizationForm" type="com.tecmty.struts.form.CatPaymentLocalizationForm"/>
+  <form-bean name="facturaClienteForm" type="com.tecmty.struts.form.FacturaClienteForm"/>
+  <form-bean name="ajusteFacturaForm" type="com.tecmty.struts.form.AjusteFacturaForm"/>
+  <form-bean name="catCreditCardForm" type="com.tecmty.struts.form.CatCreditCardForm"/>
+  <form-bean name="catMetersForm" type="com.tecmty.struts.form.CatMetersForm"/>
+  <form-bean name="tdcTarjetaCreditoForm" type="com.tecmty.struts.form.TDCTarjetaCreditoForm"/>
+  <form-bean name="reImpresionCreditNoteForm" type="com.tecmty.struts.form.ReImpresionCreditNoteForm"/>
+  <form-bean name="reporteSATForm" type="com.tecmty.struts.form.ReporteSATForm"/>
+  <form-bean name="userXRolesForm" type="com.tecmty.struts.form.UserXRolesForm"/>
+  <form-bean name="PermisosForm" type="com.tecmty.struts.form.PermisosForm"/>
+  <form-bean name="catFacturaSistemaForm" type="com.tecmty.struts.form.CatFacturaSistemaForm"/>
+  <form-bean name="CatSeriesFoliosForm" type="com.tecmty.struts.form.CatSeriesFoliosForm"/>
+  <form-bean name="GeneracionLayoutForm" type="com.tecmty.struts.form.GeneracionLayoutForm"/>
+  <form-bean name="cargaFactoresForm" type="com.tecmty.struts.form.CargaFactoresForm"/>
+  <form-bean name="ReporteDescMensualForm" type="com.tecmty.struts.form.ReporteDescMensualForm"/>
+  <form-bean name="CorreoForm" type="com.tecmty.struts.form.EnviaCFDIForm"/>
+  <form-bean name="MonitorLecturasForm"  type="com.tecmty.struts.form.MonitorLecturasForm"/>
+  <form-bean name="TimbradoPagosForm"  type="com.tecmty.struts.form.TimbradoPagosForm"/>
+  <form-bean name="UuidStatusForm"  type="com.tecmty.struts.form.UuidStatusForm"/>
+  <form-bean name="RegistroEntregaForm" type="com.tecmty.struts.form.RegistroEntregaForm"/>
+  <form-bean name="ConsecutivoFacturasForm" type="com.tecmty.struts.form.ConsecutivoFacturasForm"/>
+  <form-bean name="DashboardForm" type="com.tecmty.struts.form.DashboardForm"/>
+ </form-beans>
+ <global-forwards>
+  <forward name="noSession" path="/index.jsp"/>
+  <forward name="errorDB" path="/errordb.jsp"/>
+  <forward name="cobros" path="/cobros.do"/>
+  <forward name="aclaraciones" path="/aclaraciones.do"/>
+  <forward name="principal" path="page.inicioSCS"/>
+  <forward name="ajax" path="/ajax.jsp"/>
+ </global-forwards>
+ <action-mappings>
+    <action path="/ConceptUnit" type="com.tecmty.struts.action.CatConceptUnitAction" name="catConceptUnitForm">
+        <forward name="success" path="page.catConceptUnit"/>
+        <forward name="editRow" path="/catConceptUnitAled.jsp"/>
+ </action>  
+ 
+ <action path="/enviaCFDI" name="CorreoForm" type="com.tecmty.struts.action.EnviaCFDIAction">
+   <forward name="success" path="page.enviaCFDI"/>
+</action>
+  
+ <action path="/PayType" type="com.tecmty.struts.action.CatPayTypeAction" name="catPayTypeForm">
+        <forward name="success" path="page.catPayType"/>
+        <forward name="editRow" path="/catPayTypeEdit.jsp"/>
+ </action>
+  
+  <action path="/deadSession" type="com.tecmty.struts.action.DeadSessionAction">
+   <forward name="success" path="/index.jsp"/>
+  </action>
+  <action path="/login" name="loginForm" type="com.tecmty.struts.action.LoginAction" validate="true" input="/index.jsp">
+   <forward name="success" path="page.inicioSCS"/>
+   <forward name="fail" path="/index.jsp"/>
+   <forward name="error" path="/error.jsp"/>
+  </action>
+  <action path="/inicio" forward="page.inicioSCS"/>
+  <action path="/changepass" name="changepassForm" type="com.tecmty.struts.action.LoginAction" input="page.changepass">
+   <forward name="success" path="page.inicioSCS"/>
+   <forward name="error" path="page.changepass"/>
+   <forward name="failpass" path="page.changepass"/>
+  </action>
+  <action path="/settings" name="settingsForm" type="com.tecmty.struts.action.LoginAction" input="page.settings">
+  	<forward name="success" path="page.inicioSCS"></forward>
+ 	<forward name="error" path="page.settings"/>
+   	<forward name="failpass" path="page.settings"/>
+   	<forward name="reloadSettings" path="page.settings" />
+  </action>  
+  <action path="/user" name="userForm" type="com.tecmty.struts.action.UserAction">
+   <forward name="success" path="page.usuarios"/>
+   <forward name="fail" path="/index.jsp"/>
+   <forward name="error" path="/error.jsp"/>
+   <forward name="editRow" path="/usuariosEdit.jsp"/>
+  </action>
+  <action path="/roles" name="rolesForm" type="com.tecmty.struts.action.RolesAction">
+   <forward name="success" path="page.roles"/>
+   <forward name="editRow" path="/rolesEdit.jsp"/>
+  </action>
+  <action path="/clientes" name="clientesForm" type="com.tecmty.struts.action.ClientesAction">
+   <forward name="success" path="page.clientes"/>
+   <forward name="editRow" path="/clientesEdit.jsp"/>
+  </action>
+  <action path="/anomalias" name="catanomaliasForm" type="com.tecmty.struts.action.CatAnomaliasAction">
+   <forward name="success" path="page.anomalias"/>
+   <forward name="editRow" path="/anomaliasEdit.jsp"/>
+  </action>
+  <action path="/catmarcamedidores" name="catmedidoresForm" type="com.tecmty.struts.action.CatMarcaMedidoresAction">
+   <forward name="success" path="page.catmarcamedidores"/>
+   <forward name="editRow" path="/catmarcamedidoresEdit.jsp"/>
+  </action>
+  <action path="/precioCancelacionContrato" name="precioCancelacionContratoForm" type="com.tecmty.struts.action.PrecioCancelacionContratoAction">
+   <forward name="success" path="page.precioCancelacionContrato"/>
+   <forward name="editRow" path="/precioCancelacionContratoEdit.jsp"/>
+  </action>
+  <action path="/cattipoclientes" name="cattipoclientesForm" type="com.tecmty.struts.action.CatTipoClientesAction">
+   <forward name="success" path="page.cattipoclientes"/>
+   <forward name="editRow" path="/cattipoclientesEdit.jsp"/>
+  </action>
+  <action path="/catclaseclientes" name="catclaseclientesForm" type="com.tecmty.struts.action.CatClaseClientesAction">
+   <forward name="success" path="page.catclaseclientes"/>
+   <forward name="editRow" path="/catclaseclientesEdit.jsp"/>
+  </action>
+  <action path="/applications" name="applicationsForm" type="com.tecmty.struts.action.ApplicationsAction">
+   <forward name="success" path="page.aplicaciones"/>
+   <forward name="editRow" path="/aplicacionesEdit.jsp"/>
+  </action>
+  <action path="/modules" name="modulesForm" type="com.tecmty.struts.action.ModulesAction">
+   <forward name="success" path="page.modules"/>
+   <forward name="editRow" path="/modulesEdit.jsp"/>
+  </action>
+  <action path="/screens" name="screensForm" type="com.tecmty.struts.action.ScreensAction">
+   <forward name="success" path="page.pantallas"/>
+   <forward name="editRow" path="/pantallasEdit.jsp"/>
+  </action>
+  <action path="/functionalities" name="functionalitiesForm" type="com.tecmty.struts.action.FunctionalitiesAction">
+   <forward name="success" path="page.funcionalidades"/>
+   <forward name="editRow" path="/funcionalidadesEdit.jsp"/>
+  </action>
+  <action path="/catgiros" name="catGirosForm" type="com.tecmty.struts.action.CatGirosAction">
+   <forward name="success" path="page.catgiros"/>
+   <forward name="editRow" path="/catgirosEdit.jsp"/>
+  </action>
+  <action path="/catobservacionpred" name="catObservacionPredForm" type="com.tecmty.struts.action.CatObservacionPredAction">
+   <forward name="success" path="page.catobservacionpredios"/>
+   <forward name="editRow" path="/catobservacionprediosEdit.jsp"/>
+  </action>
+  <action path="/inspections" name="inspectionsForm" type="com.tecmty.struts.action.InspectionsAction">
+   <forward name="success" path="page.inspecciones"/>
+   <forward name="editRow" path="page.inspeccionesResultadoDetalle"/>
+   <forward name="insertRow" path="page.altaInspecciones"/>
+   <forward name="cambiarServiciosPopUp" path="/cambiaTarifaPopUp.jsp"/>
+  </action>
+  <action path="/micromedicion" name="micromedicionForm" type="com.tecmty.struts.action.MicromedicionAction">
+   <forward name="success" path="page.micromedicion"/>
+   <forward name="editRow" path="page.micromedicionResultadoDetalle"/>
+   <forward name="insertRow" path="page.altaMicromedicion"/>
+   <forward name="findMet" path="/metLookUp.do"/>
+  </action>
+  <action path="/catresults" name="catResultsForm" type="com.tecmty.struts.action.CatResultsAction">
+   <forward name="success" path="page.catresultados"/>
+   <forward name="editRow" path="/catresultadosEdit.jsp"/>
+  </action>
+  <action path="/subsec" name="subSecForm" type="com.tecmty.struts.action.SubSecAction">
+   <forward name="success" path="page.subsec"/>
+   <forward name="editRow" path="/subsecEdit.jsp"/>
+  </action>
+  <action path="/cattrabajo" name="cattrabajoForm" type="com.tecmty.struts.action.CatTrabajoAction">
+   <forward name="success" path="page.cattrabajo"/>
+   <forward name="editRow" path="/cattrabajoEdit.jsp"/>
+  </action>
+  <action path="/accLookUp" name="acclookupForm" type="com.tecmty.struts.action.AccLookUpAction">
+   <forward name="success" path="page.acclookup"/>
+  </action>
+  <action path="/conLookUp" name="conlookupForm" type="com.tecmty.struts.action.ConLookUpAction">
+   <forward name="success" path="page.conlookup"/>
+  </action>
+  <action path="/folLookUp" name="follookupForm" type="com.tecmty.struts.action.FolLookUpAction">
+   <forward name="success" path="page.follookup"/>
+  </action>
+  <action path="/catdiametros" name="catdiametrosForm" type="com.tecmty.struts.action.CatDiametrosAction">
+   <forward name="success" path="page.catdiametros"/>
+   <forward name="editRow" path="/catdiametrosEdit.jsp"/>
+  </action>
+  <action path="/catmovimiento" name="catmovimientoForm" type="com.tecmty.struts.action.CatMovimientoAction">
+   <forward name="success" path="page.catmovimiento"/>
+   <forward name="editRow" path="/catmovimientoEdit.jsp"/>
+  </action>
+  <action path="/generacionMicromed" name="lecturesForm" type="com.tecmty.struts.action.GeneracionMicromedAction">
+   <forward name="success" path="page.generacionOTM"/>
+  </action>
+  <action path="/inspectionsMetersMicro" name="lecturesForm" type="com.tecmty.struts.action.InspectionsMetersMicroAction">
+   <forward name="success" path="page.inspectionsMetersMicro"/>
+  </action>
+  <action path="/descuentosxconceptos" name="descuentosxconceptosForm" type="com.tecmty.struts.action.DescuentosxConceptosAction">
+   <forward name="success" path="page.descuentosxconceptos"/>
+   <forward name="editRow" path="/descuentosxconceptosEdit.jsp"/>
+  </action>
+  <action path="/catdescuentos" name="catdescuentosForm" type="com.tecmty.struts.action.CatDescuentosAction">
+   <forward name="success" path="page.catdescuentos"/>
+   <forward name="editRow" path="/catdescuentosEdit.jsp"/>
+  </action>
+  <action path="/cashdesk" name="cashdeskForm" type="com.tecmty.struts.action.CashDeskAction">
+   <forward name="success" path="page.cajaregistradora"/>
+   <forward name="editRow" path="/cajaregistradoraEdit.jsp"/>
+  </action>
+  <action path="/catConceptsGroups" name="catconceptosGruposForm" type="com.tecmty.struts.action.CatConceptsGroupsAction">
+   <forward name="success" path="page.catConceptosGrupos"/>
+   <forward name="editRow" path="/catConceptosGruposEdit.jsp"/>
+  </action>
+  <action path="/CatDepartamentos" name="CatDepartamentosForm" type="com.tecmty.struts.action.CatDepartamentosAction">
+   <forward name="success" path="page.CatDepartamentos"/>
+   <forward name="editRow" path="/catDepartamentosEdit.jsp"/>
+    <forward name="insertRow" path="/catDepartamentosAlta.jsp"/>
+  </action>
+  <action path="/CatTipoCalle" name="CatTipoCalleForm" type="com.tecmty.struts.action.CatTipoCalleAction">
+   <forward name="success" path="page.CatTipoCalle"/>
+   <forward name="editRow" path="/catTipoCalleEdit.jsp"/>
+    <forward name="insertRow" path="/catTipoCalleAlta.jsp"/>
+  </action>
+  <action path="/CatTipoInteriores" name="CatTipoInterioresForm" type="com.tecmty.struts.action.CatTipoInterioresAction">
+   <forward name="success" path="page.CatTipoInteriores"/>
+   <forward name="editRow" path="/catTipoInterioresEdit.jsp"/>
+    <forward name="insertRow" path="/catTipoInterioresAlta.jsp"/>
+  </action>
+  <action path="/CatTituloTrabajo" name="CatTituloTrabajoForm" type="com.tecmty.struts.action.CatTituloTrabajoAction">
+   <forward name="success" path="page.CatTituloTrabajo"/>
+   <forward name="editRow" path="/catTituloTrabajoEdit.jsp"/>
+    <forward name="insertRow" path="/catTituloTrabajoAlta.jsp"/>
+  </action>
+  <action path="/catconceptos" name="catconceptosForm" type="com.tecmty.struts.action.CatConceptosAction">
+   <forward name="success" path="page.catconceptos"/>
+   <forward name="editRow" path="/catconceptosEdit.jsp"/>
+   <forward name="replicarRow" path="/catconceptosReplicar.jsp"/>
+  </action>
+  <action path="/catalmacenes" name="catalmacenesForm" type="com.tecmty.struts.action.CatAlmacenesAction">
+   <forward name="success" path="page.catalmacenes"/>
+   <forward name="editRow" path="/catalmacenesEdit.jsp"/>
+  </action>
+  <action path="/catarticulos" name="catarticulosForm" type="com.tecmty.struts.action.CatArticulosAction">
+   <forward name="success" path="page.catarticulos"/>
+   <forward name="editRow" path="/catarticulosEdit.jsp"/>
+  </action>
+  <action path="/medidores" name="medidoresForm" type="com.tecmty.struts.action.MedidoresAction">
+   <forward name="success" path="page.medidores"/>
+  </action>
+  <action path="/metLookUp" name="metlookupForm" type="com.tecmty.struts.action.MetLookUpAction">
+   <forward name="success" path="page.metlookup"/>
+  </action>
+  <action path="/catestudiosocec" name="catestudiosocecForm" type="com.tecmty.struts.action.CatEstudioSocEcAction">
+   <forward name="success" path="page.capturarESC"/>
+   <forward name="editRow" path="page.editarESC"/>
+   <forward name="insertRow" path="page.altaESC"/>
+  </action>
+  <action path="/TypePermissions" name="typePermissionsForm" type="com.tecmty.struts.action.TypePermissionsAction">
+   <forward name="success" path="page.typePermissions"/>
+   <forward name="editRow" path="/typePermissionsEdit.jsp"/>
+  </action>
+  <action path="/funcxPermissions" name="funcxPermissionsForm" type="com.tecmty.struts.action.FuncxPermissionsAction">
+   <forward name="success" path="page.funcxPermissions"/>
+   <forward name="editRow" path="/funcxPermissionsEdit.jsp"/>
+  </action>
+  <action path="/Permissions" name="permissionsForm" type="com.tecmty.struts.action.PermissionsAction">
+   <forward name="success" path="page.permissions"/>
+   <forward name="editRow" path="/permissionsEdit.jsp"/>
+  </action>
+  <action path="/getSelect" type="com.tecmty.struts.action.SelectAction">
+   <forward name="success" path="/getSelect.jsp"/>
+  </action>
+  <action path="/cathousetype" type="com.tecmty.struts.action.CatHouseTypeAction" name="catHouseTypeForm">
+   <forward name="success" path="page.tipocasas"/>
+   <forward name="editRow" path="/cathouseTypeEdit.jsp"/>
+  </action>
+  <action path="/catClaseFuga" type="com.tecmty.struts.action.CatClaseFugaAction" name="catClaseFugaForm">
+   <forward name="success" path="page.catClaseFuga"/>
+   <forward name="editRow" path="/catClaseFugaEdit.jsp"/>
+  </action>
+  <action path="/catTipoTelefono" type="com.tecmty.struts.action.CatTipoTelefonoAction" name="catTipoTelefonoForm">
+   <forward name="success" path="page.catTipoTelefono"/>
+   <forward name="editRow" path="/catTipoTelefonoEdit.jsp"/>
+  </action>
+  <action path="/tecnicos" type="com.tecmty.struts.action.TecnicosAction" name="tecnicosForm">
+   <forward name="success" path="page.tecnicos"/>
+   <forward name="editRow" path="/tecnicosEdit.jsp"/>
+  </action>
+   <action path="/catRangos" type="com.tecmty.struts.action.CatRangosAction" name="catRangosForm">
+   <forward name="success" path="page.catRangos"/>
+   <forward name="editRow" path="/catRangosEdit.jsp"/>
+  </action>
+  <action path="/CatNivelesDescuentosUsuarios" name="CatNivelesDescuentosUsuariosForm" type="com.tecmty.struts.action.CatNivelesDescuentosUsuariosAction">
+   <forward name="success" path="page.CatNivelesDescuentosUsuarios"/>
+   <forward name="editRow" path="/catNivelesDescuentosUsuariosEdit.jsp"/>
+  </action>
+   <action path="/CatNivelesDescuentos" name="CatNivelesDescuentosForm" type="com.tecmty.struts.action.CatNivelesDescuentosAction">
+   <forward name="success" path="page.CatNivelesDescuentos"/>
+   <forward name="editRow" path="/catNivelesDescuentosEdit.jsp"/>
+  </action>
+   <action path="/catTipoNotificacion" type="com.tecmty.struts.action.CatTipoNotificacionAction" name="catTipoNotificacionForm">
+   <forward name="success" path="page.catTipoNotificacion"/>
+   <forward name="editRow" path="/catTipoNotificacionEdit.jsp"/>
+  </action>
+  <action path="/catOrigenFuga" type="com.tecmty.struts.action.CatOrigenFugaAction" name="catOrigenFugaForm">
+   <forward name="success" path="page.catOrigenFuga"/>
+   <forward name="editRow" path="/catOrigenFugaEdit.jsp"/>
+  </action>
+  <action path="/catcalltype"
+          type="com.tecmty.struts.action.CatCallTypeAction" name="catCallTypeForm">
+   <forward name="success" path="page.tipollamada"/>
+   <forward name="editRow" path="/catCallTypeEdit.jsp"/>
+  </action>
+  
+  <action path="/catcircuit" name="catCircuitForm" type="com.tecmty.struts.action.catCircuitAction">
+   <forward name="success" path="page.circuit"/>
+   <forward name="editRow" path="/catCircuitEdit.jsp"/>
+  </action>
+  
+    <action path="/catcomplainttype"
+            type="com.tecmty.struts.action.CatComplaintTypeAction" name="catComplaintTypeForm">
+   <forward name="success" path="page.tipoquejas"/>
+   <forward name="editRow" path="/catComplaintTypeEdit.jsp"/>
+  </action>
+  <action path="/catcomplainttype2"
+            type="com.tecmty.struts.action.CatComplaintType2Action" name="catComplaintType2Form">
+   <forward name="success" path="page.tipoquejas2"/>
+   <forward name="editRow" path="/catComplaintType2Edit.jsp"/>
+  </action>
+   <action path="/catTipoFuga" type="com.tecmty.struts.action.CatTipoFugaAction" name="catTipoFugaForm">
+   <forward name="success" path="page.catTipoFuga"/>
+   <forward name="editRow" path="/catTipoFugaEdit.jsp"/>
+  </action>
+  <action path="/catinsen" type="com.tecmty.struts.action.CatInsenAction" name="catinsenForm">
+   <forward name="success" path="page.catinsen"/>
+   <forward name="editRow" path="page.catinsenedit"/>
+  </action>
+  <action path="/cobros" type="com.tecmty.struts.action.CobrosAction" name="cobrosForm">
+   <forward name="openCashDesk" path="page.aperturacaja"/>
+   <forward name="success" path="page.cobros"/>
+   <forward name="closedCashDesk" path="page.cerrarcaja"/>
+   <forward name="payType" path="/tipopago.jsp"/>
+   <forward name="calculatorAccount" path="/calculadoracuentas.jsp"/>
+   <forward name="multiplePayments" path="/pagosMultiples.jsp"/>
+   <forward name="doPay" path="/aplicapago.jsp"/>
+   <forward name="doPayMultiple" path="/aplicapagoMultiple.jsp"/>
+   <forward name="toIndex" path="page.inicioSCS"/>
+   <forward name="toRePrint" path="/cobrosReImp.jsp"/>
+  </action>
+  <action path="/clnLookUp" type="com.tecmty.struts.action.ClnLookUpAction" name="clnlookupForm">
+   <forward name="success" path="page.clnlookup"/>
+  </action>
+  <action path="/catColonias" type="com.tecmty.struts.action.CatColoniasAction" name="CatColoniasForm">
+   <forward name="success" path="page.catcolonias"/>
+   <forward name="editRow" path="/catcoloniasEdit.jsp"/>
+   <forward name="aSec" path="page.catcoloniasAsec"/>
+  </action>
+  <action path="/servicios" type="com.tecmty.struts.action.ServiciosAction" name="altaContratoForm">
+   <forward name="success" path="page.servicios"/>
+   <forward name="editRow" path="/altacontrato.jsp"/>
+   <forward name="dtsPred" path="page.datospredio"/>
+   <forward name="dirPred" path="page.dirpredio"/>
+   <forward name="concepCon" path="page.concepcontrato"/>
+   <forward name="altaCliente" path="/clientesEditServicios.jsp"/>
+  </action>
+  <action path="/catlecturistas"
+          type="com.tecmty.struts.action.CatLecturistasAction" name="catLecturistasForm">
+   <forward name="success" path="page.catlecturistas"/>
+   <forward name="editRow" path="/catlecturistasEdit.jsp"/>
+  </action>
+  <action path="/lectures" type="com.tecmty.struts.action.LecturesAction" name="lecturesForm">
+   <forward name="success" path="page.lectures"/>
+  </action>
+  <action path="/lecturesManual" type="com.tecmty.struts.action.LecturesManualAction" name="lecturesForm">
+   <forward name="success" path="page.lecturesManual"/>
+  </action>
+   <action path="/subsecClose" type="com.tecmty.struts.action.SubSecCloseAction" name="subSecForm">
+   <forward name="success" path="page.subsecClose"/>
+   <forward name="imprimirReporte" path="/reports/rwservlet" redirect="true"/>
+  </action>
+  <action path="/lecturesValidate" type="com.tecmty.struts.action.LecturesValidateAction" name="lecturesForm">
+   <forward name="success" path="page.lecturesValidate"/>
+   <forward name="history" path="/lecturesHistory.jsp"/>
+   <forward name="details" path="/lecturesValidateDetail.jsp"/>
+  </action>
+  <action path="/lecturesSummary" type="com.tecmty.struts.action.LecturesSummaryAction" name="lecturesSummaryForm">
+   <forward name="success" path="page.lecturesSummary"/>
+  </action>
+  <action path="/factibilidad" name="factibilidadForm" type="com.tecmty.struts.action.FactibilidadAction">
+   <!--<forward name="success" path="page.factibilidad"/>-->
+   <forward name="cmenRow" path="page.capturamensualidad"/>
+   <forward name="resmenRow" path="page.resultadomensualidad"/>
+	<forward name="success" path="page.altafactibilidad"/>
+	<forward name="datosCons" path="page.datosconstruccion"/>
+	<forward name="conFac" path="page.conceptosfactibilidad"/>
+  </action>
+  <action path="/certnoadeudo" name="certnoadeudoForm" type="com.tecmty.struts.action.CertNoAdeudoAction">
+   <forward name="catcnaRow" path="page.certificadonoadeudo"/>
+   <forward name="success" path="page.catcertificadonoadeudo"/>
+   <forward name="editRow" path="/catcertificadonoadeudoEdit.jsp"/>
+  </action>
+  <action path="/cajaexterna" type="com.tecmty.struts.action.CajaexternaAction" name="cajaexternaForm">
+   <forward name="success" path="page.cajaExternaTalon"/>
+   <forward name="editRow" path="/cExternaImporteEdit.jsp"/>
+   <forward name="printRow" path="/cajaexternatalonesImp.jsp"/>
+   <forward name="toIndex" path="page.inicioSCS"/>
+  </action>
+  <action path="/cajaexternafile" type="com.tecmty.struts.action.CajaexternafileAction" name="cajaexternaForm">
+   <forward name="success" path="page.cajaExternaFile"/>
+   <forward name="printRow" path="/cajaexternafileImp.jsp"/>
+   <forward name="toIndex" path="page.inicioSCS"/>
+   <forward name="addFile" path="/cajaExternaFileAdd.jsp"/>
+  </action>
+  <action path="/corteParcial" type="com.tecmty.struts.action.CorteParcialAction" name="corteparcialForm">
+   <forward name="success" path="page.corteParcial"/>
+   <forward name="toIndex" path="page.inicioSCS"/>
+   <forward name="editRow" path="/corteparcialImp.jsp"/>
+  </action>
+  <action path="/admonServicios" type="com.tecmty.struts.action.AdmonServiciosAction" name="admonserviciosForm">
+   <forward name="success" path="page.admonservicios"/>
+  </action>
+  <action path="/otroscargos" type="com.tecmty.struts.action.OtrosCargosAction" name="otroscargosForm">
+   <forward name="success" path="page.otroscargos"/>
+  </action>
+  <action path="/corteCaja" type="com.tecmty.struts.action.CorteCajaAction" name="corteCajaForm">
+  <forward name="success" path="page.corteCaja"/>
+  <forward name="toIndex" path="page.inicioSCS"/>
+  <forward name="reports" path="/ventanaReports.jsp"/>
+  </action>
+  <action path="/generacionContrato" type="com.tecmty.struts.action.GeneracionContratoAction" name="generacioncontratoForm">
+    <forward name="success" path="page.generacioncontrato"/>
+  </action>
+  <action path="/revisionCorteParcial" type="com.tecmty.struts.action.RevisionCorteParcialAction" name="revisioncorteparcialForm">
+  	<forward name="success" path="page.revisionCorteParcial"/>
+        <forward name="toIndex" path="page.inicioSCS"/>
+  </action>
+   <action path="/generacionFacturacion" type="com.tecmty.struts.action.GeneracionFacturacionAction" name="lecturesForm">
+   <forward name="success" path="page.generacionFacturacion"/>
+  </action>
+  <action path="/corteCajaCoordi" type="com.tecmty.struts.action.CorteCajaCoordiAction" name="corteCajaForm">
+  <forward name="success" path="page.corteCajaCoordi"/>
+  <forward name="toIndex" path="page.inicioSCS"/>
+  <forward name="reports" path="/ventanaReports.jsp"/>
+  </action>
+  <action path="/generaPDF" type="com.tecmty.struts.action.GeneraPDFAction" name="generaPDFForm">
+   <forward name="success" path="page.generaPDF"/>
+  </action>
+  <action path="/aclaraciones" type="com.tecmty.struts.action.AclaracionesAction" name="aclaracionesForm">
+    <forward name="success" path="page.aclaraciones"/>
+    <forward name="inspecciones" path="page.aclninspecciones"/>
+    <forward name="lecturas" path="page.aclnLecturas"/>
+    <forward name="emergencias" path="page.aclnEmergencias"/>
+    <forward name="orden" path="page.aclnOrdenes"/>
+    <forward name="quejas" path="page.aclnQuejas"/>
+    <forward name="pagos" path="page.aclnPagos"/>
+    <forward name="toLecturesValidate" path="page.aclnLecturasPopUp"/>
+    <forward name="tarifas" path="page.aclnTarifas"/>
+    <forward name="pagosFolio" path="page.aclnPagosFolio"/>
+    <forward name="inspeccionesFolio" path="page.aclnInspeccionesFolio"/>
+    <forward name="descuentos" path="page.aclnDescuentos"/>
+    <forward name="retenciones" path="page.aclnRetenciones"/>
+    <forward name="descuentosFolio" path="page.aclnDescuentosFolio"/>
+    <forward name="parcialidades" path="page.aclnParcialidades"/>
+    <forward name="factibilidades" path="page.aclnFactibilidades"/>
+    <forward name="cargos" path="page.aclnCargos"/>
+    <forward name="garantias" path="page.aclnGarantias"/>
+    <forward name="entregas" path="page.aclnEntregas"/>
+    <forward name="ubicacionMap" path="page.aclnEntegasMap"/>
+    <forward name="sanciones" path="page.aclnSanciones"/>
+    <forward name="facturaciones" path="page.aclnFacturaciones"/>
+    <forward name="successFolio" path="page.aclnFolios"/>
+    <forward name="calendarioFacturacion" path="page.aclnCalendarioFacturacion"/>
+    <forward name="observaciones" path="page.aclnObservaciones"/>
+    <forward name="observacionesAdd" path="/aclnObservacionesAdd.jsp"/>
+    <forward name="bitacoraPadron" path="page.aclnBitacoraPadron"/>
+    <forward name="aclaraCondicionar" path="page.aclaraCondicionar"/>
+    <forward name="juridico" path="page.aclnJuridico"/>
+	<!--<forward name="limpieza" path="page.aclnPagosLimpieza"/>-->
+	<forward name="pagosFolioCuenta" path="page.aclnPagosFolioCuenta"/>
+	<forward name="pagosAnticipados" path="page.aclnPagosAnticipados"/>
+    <forward name="toRePrint" path="/cobrosReImp.jsp"/>
+  </action>
+  <action path="/lotes" type="com.tecmty.struts.action.LotesAction" name="lotesForm">
+	<forward name="success" path="page.lotes"/>
+	<forward name="altalote" path="page.altalote"/>
+  </action>
+  <action path="/cancelaCobro" type="com.tecmty.struts.action.CancelaCobroAction" name="cancelaCobroForm">
+    <forward name="success" path="page.cancelaCobro"/>
+    <forward name="popUp" path="/cancelaCobroPopUp.jsp"/>
+  </action>
+   <action path="/catprecioconcepto" type="com.tecmty.struts.action.CatPrecioConceptoAction" name="catPrecioConceptoForm">
+    <forward name="success" path="page.catprecioconcepto"/>
+    <forward name="duplica" path="/catprecioconceptoduplica.jsp"/>
+    <forward name="altaPrecioConcepto" path="/catPrecioConceptoAlta.jsp"/>
+ </action>   
+  <action path="/despachos" type="com.tecmty.struts.action.DespachosAction"  name="despachosForm">
+    <forward name="success" path="page.despachos"/>
+    <forward name="editRow" path="/despachosEdit.jsp"/>
+  </action>
+  <action path="/catacciones" type="com.tecmty.struts.action.CatAccionesAction" name="cataccionesForm">
+    <forward name="success" path="page.catacciones"/>
+    <forward name="editRow" path="/cataccionesEdit.jsp"/>
+  </action>
+   <action path="/catbuilders" type="com.tecmty.struts.action.CatBuildersAction" name="catbuildersForm">
+    <forward name="success" path="page.catbuilders"/>
+    <forward name="editRow" path="/catBuildersEdit.jsp"/>
+  </action>
+  <action path="/domicializacionrecibo"  type="com.tecmty.struts.action.DomicializacionReciboAction" name="domicializacionReciboForm">
+    <forward name="success" path="page.domicializacionrecibo"/>
+    <forward name="domderecibo" path="page.domicializacionderecibo"/>
+  </action>
+  <action path="/domiciliacion" type="com.tecmty.struts.action.DomiciliacionAction" name="domiciliacionForm">
+    <forward name="success" path="page.domiciliacionMenu"/>
+    <forward name="reporte" path="page.domiciliacionReporte"/>
+    <forward name="editRow" path="/domiciliacionReporteImp.jsp"/>
+    <forward name="generacion" path="page.domiciliacionGeneracion"/>
+    <forward name="renombrar" path="page.domiciliacionRenombrar"/>
+    <forward name="renombrarEdit" path="page.domiciliacionRenombrarEdit"/>
+    <forward name="aplicar" path="page.domiciliacionAplicar"/>
+    <forward name="aplicarResp" path="page.domiciliacionAplicarResp"/>
+    <forward name="aplicarRespBc" path="page.domiciliacionAplicarRespBc"/>
+    <forward name="aplicarRespLq" path="page.domiciliacionAplicarRespLq"/>
+    <forward name="aplicarRespRc" path="page.domiciliacionAplicarRespRc"/>
+    <forward name="reactivar" path="page.domiciliacionReactivar"/>
+  </action>
+  <action path="/generarRutas" type="com.tecmty.struts.action.GenerarRutasAction" name="generarRutasForm">
+   <forward name="success" path="page.generarRutas"/>
+  </action>
+  <action path="/descuentos" type="com.tecmty.struts.action.DescuentosAction" name="descuentosForm">
+    <forward name="success" path="page.descuentos"/>
+    <forward name="descuentosInfo" path="/descuentosInfo.jsp"/>
+    <forward name="toIndex" path="page.inicioSCS"/>
+  </action>
+  <action path="/generarEntrega" type="com.tecmty.struts.action.GenerarEntregaAction" name="generarEntregaForm">
+   <forward name="success" path="page.rangoEntrega"/>
+   <forward name="deliveryRoutes" path="page.muestraRutasEntrega"/>
+  </action>
+  <action path="/muestraRutasEntrega" type="com.tecmty.struts.action.MuestraEntregaAction" name="generarEntregaForm">
+   <forward name="success" path="page.muestraRutasEntrega"/>
+  </action>
+   <action path="/ordenaRutas" type="com.tecmty.struts.action.OrdenaRutasAction" name="ordenaRutasForm">
+   <forward name="success" path="page.ordenaRutas"/>
+    <forward name="routesRange" path="page.rangoRutas"/>
+  </action>
+  <action path="/reporteCorteCajera" type="com.tecmty.struts.action.ReporteCorteCajeraAction" name="reporteCorteCajeraForm">
+    <forward name="success" path="page.reporteCorteCajera"/>
+  </action>
+  <action path="/cambioNombreCuenta" type="com.tecmty.struts.action.CambioNombreCuentaAction" name="cambioNombreCuentaForm">
+   <forward name="success" path="page.cambioNombreCuenta"/>
+   <forward name="editRow" path="/cambioNombre.jsp"/>
+   </action>
+   <action path="/ligarCuentasLotes" type="com.tecmty.struts.action.LigarCuentasLotesAction" name="ligarCuentasLotesForm">
+   <forward name="success" path="page.ligarCuentasLotes"/>
+  </action>
+  <action path="/ligarLotes" type="com.tecmty.struts.action.LotesListAction" name="lotesListForm">
+   <forward name="success" path="page.lotesList"/>
+   <forward name="altaLote" path="/altaLoteContrato.jsp"/>
+  </action>
+  <action path="/reporteCorteUbicacion" type="com.tecmty.struts.action.ReporteCorteUbicacionAction" name="reporteCorteUbicacionForm">
+    <forward name="success" path="page.reporteCorteUbicacion"/>
+  </action>
+  <action path="/reImpresion" type="com.tecmty.struts.action.ReImpresionAction" name="reImpresionForm">
+    <forward name="success" path="page.reImpresion"/>
+  </action>
+  <action path="/admoncuentas" type="com.tecmty.struts.action.AdmonCuentasAction" name="admoncuentasForm">
+   <forward name="success" path="page.admoncuentasbusqueda"/>
+      <forward name="accountEdit" path="page.admoncuentasactualizacion"/>
+	  <forward name="cambiarServiciosCuentasPopUp" path="/cambiaTarifaCuentasPopUp.jsp"/>
+  </action>
+  <action path="/parcializar" type="com.tecmty.struts.action.ParcializarAction" name="parcializarForm">
+   <forward name="success" path="page.parcializar"/>
+   <forward name="toIndex" path="page.inicioSCS"/>
+   <forward name="error" path="/parcializarPopUp.jsp"/>
+  </action>
+  <action path="/cancelarCuenta" type="com.tecmty.struts.action.CancelarCuentaAction" name="cancelarCuentaForm">
+   <forward name="success" path="page.cancelarCuenta"/>
+   </action>
+  <action path="/juridico" type="com.tecmty.struts.action.JuridicoAction" name="juridicoForm">
+   <forward name="success" path="page.juridico"/>
+   <forward name="reasignar" path="page.reasignardespacho"/>
+   <forward name="follow" path="page.juridicoAcciones"/>
+   </action>
+  <action path="/generaReporteParcialidad" type="com.tecmty.struts.action.GeneraReporteParcialidadAction" name="generaReporteParcialidadForm">
+    <forward name="success" path="page.generaReporteParcialidad"/>
+  </action>
+  <action path="/reporteCajaExterna" type="com.tecmty.struts.action.ReporteCajaExternaAction" name="reporteCajaExternaForm">
+    <forward name="success" path="page.reporteCajaExterna"/>
+  </action>
+  <action path="/reporteCajaExternaDet" type="com.tecmty.struts.action.ReporteCajaExternaDetAction" name="reporteCajaExternaDetForm">
+    <forward name="success" path="page.reporteCajaExternaDet"/>
+  </action>
+   <action path="/historiasAutomaticas" type="com.tecmty.struts.action.HistoriasAutomaticasAction" name="historiasAutomaticasForm">
+    <forward name="success" path="page.historiasAutomaticas"/>
+  </action>
+  <action path="/retencionCuenta" type="com.tecmty.struts.action.RetencionCuentaAction" name="retencionCuentaForm">
+    <forward name="success" path="page.retencionCuenta"/>
+    <forward name="toIndex" path="page.inicioSCS"/>
+  </action>
+  <action path="/condicionaCuenta" type="com.tecmty.struts.action.CondicionaCuentaAction" name="condicionaCuentaForm">
+    <forward name="success" path="page.condicionaCuenta"/>
+    <forward name="toIndex" path="page.inicioSCS"/>
+  </action>
+   <action path="/cancelaCobroSiempre" type="com.tecmty.struts.action.CancelaCobroSiempreAction" name="cancelaCobroForm">
+    <forward name="success" path="page.cancelaCobroSiempre"/>
+    <forward name="popUp" path="/cancelaCobroSPopUp.jsp"/>
+  </action>
+  <action path="/repcargosaplicados" name="catmovimientoForm" type="com.tecmty.struts.action.RepCargosAplicadosAction">
+   <forward name="success" path="page.repcargosaplicados"/>
+  </action>
+  <action path="/catcalendariocomercial" type="com.tecmty.struts.action.CatComercialCalendarAction" name="catComercialCalendarForm">
+	<forward name="success" path="page.catComercialCalendar"/>
+	<forward name="calComercialPopUp" path="/catComercialCalendarEdit.jsp"/>
+  </action>
+  <action path="/deshacerDiscParc" type="com.tecmty.struts.action.DeshacerDiscParcAction" name="deshacerDiscParcForm">
+    <forward name="success" path="page.deshacerDescParc"/>
+ </action>
+ <action path="/deshacerParcialidadCuenta" type="com.tecmty.struts.action.DeshacerParcialidadAction" name="UndoParcialityForm">
+    <forward name="success" path="page.deshacerParcialidadCuenta"/>
+    <forward name="toIndex" path="page.inicioSCS"/>
+ </action>
+ <action path="/caratulaFact" name="caratulaFacturacionForm" type="com.tecmty.struts.action.CaratulaFacturacionAction">
+	<forward name="success" path="page.caratulaFacturacion"/>
+	<forward name="imprimirCaratula" path="/reports/rwservlet" redirect="true"/>
+  </action>
+  <action path="/areaComercialReport" name="areaComercialReportForm" type="com.tecmty.struts.action.AreaComercialReportAction">
+	<forward name="success" path="page.areaComercialReport"/>
+	<forward name="imprimirAreaComercial" path="/reports/rwservlet" redirect="true"/>
+  </action>
+  <action path="/cancelaCobroFol" type="com.tecmty.struts.action.CancelaCobroFolAction" name="cancelaCobroFolForm">
+    <forward name="success" path="page.cancelaCobroFolio"/>
+    <forward name="popUp" path="/cancelaCobroPopUp.jsp"/>
+  </action>
+  <action path="/cancelarDescuentos" type="com.tecmty.struts.action.CancelarDescuentosAction" name="cancelarDescuentosForm">
+    <forward name="success" path="page.cancelarDescuentos"/>
+    <forward name="toIndex" path="page.inicioSCS"/>
+  </action>
+  <action path="/fixDue" type="com.tecmty.struts.action.FixDueAction" name="fixDueForm">
+    <forward name="success" path="page.fixDue"/>
+  </action>
+  <action path="/conFoliosFact" name="conFoliosFactForm"
+          type="com.tecmty.struts.action.ConFoliosFactAction">
+    <forward name="success" path="page.conFoliosFactibilidad"/>
+    <forward name="consultaView" path="/conFoliosFactibilidadView.jsp"/>
+  </action>
+  <action path="/altaCorteReconexion" name="altaCorteReconexionForm" type="com.tecmty.struts.action.AltaCorteReconexionAction">
+    <forward name="success" path="page.altacortereconexion"/>
+    <forward name="toIndex" path="page.inicioSCS"/>
+  </action>
+  <action path="/admonRezago" name="admonRezagoForm"
+          type="com.tecmty.struts.action.AdmonRezagoAction">
+    <forward name="success" path="page.admonRezago"/>
+    <forward name="editRow" path="page.resultadoAdmonRezago"/>
+    <forward name="cancelOrder" path="/admonRezagoCancel.jsp"/>
+  </action>
+  <action path="/aplazamientos" type="com.tecmty.struts.action.AplazamientosAction" name="aplazamientosForm">
+    <forward name="success" path="page.aplazamientos"/>
+    <forward name="toIndex" path="page.inicioSCS"/>
+  </action>
+  <action path="/busquedas" name="busquedaForm" type="com.tecmty.struts.action.BusquedaAction">
+    <forward name="success" path="page.busqueda"/>
+  </action>
+  <action path="/emergencias" name="emergenciasForm" type="com.tecmty.struts.action.EmergenciasAction">
+    <forward name="success" path="page.emergencias"/>
+    <forward name="editRow" path="page.actualizaEmergencias"/>
+    <forward name="insertRow" path="page.capturaEmergencias"/>
+     <forward name="aclaraEmergencias" path="page.aclnEmergencias"/>
+  </action>
+  <action path="/quejas" name="quejasForm" type="com.tecmty.struts.action.QuejasAction">
+    <forward name="success" path="page.quejas"/>
+    <forward name="editRow" path="page.actualizaQuejas"/>
+    <forward name="insertRow" path="page.capturaQuejas"/>
+     <forward name="aclaraQuejas" path="page.aclnQuejas"/>
+  </action>
+  <action path="/ajax/quejas" type="com.tecmty.struts.action.ajax.QuejasAction">
+    <forward name="success" path="/common/jsonOutput.jsp" />
+  </action>
+  <action path="/catpleadiscounts" name="catPleaDiscountsForm" type="com.tecmty.struts.action.CatPleaDiscountsAction">
+    <forward name="success" path="page.catpleadiscounts"/>
+    <forward name="editRow" path="/catpleadiscountsedit.jsp"/>
+  </action>
+  <action path="/calculationParams" name="calculationParamsForm" type="com.tecmty.struts.action.CalculationParametersAction">
+    <forward name="success" path="page.calculationParams"/>
+  </action>
+  <action path="/catrates" name="catRatesForm" type="com.tecmty.struts.action.CatRatesAction">
+    <forward name="success" path="page.tipotarifas"/>
+    <forward name="editRow" path="/catratesEdit.jsp"/>
+  </action>
+  <action path="/catAnomaliesInfo" type="com.tecmty.struts.action.CatAnomaliesInfoAction" name="catAnomaliesInfoForm">
+    <forward name="success" path="page.catAnomaliesInfo"/>
+    <forward name="editRow" path="/catAnomaliesInfoEdit.jsp"/>
+  </action>
+   <action path="/cattipodemedidores" type="com.tecmty.struts.action.CatMeterTypesAction" name="catMeterTypesForm">
+   <forward name="success" path="page.cattipodemedidores"/>
+   <forward name="editRow" path="/catMeterTypesEdit.jsp"/>
+  </action>
+   <action path="/catestatusdemedidores" type="com.tecmty.struts.action.CatMeterStatusAction" name="catMeterStatusForm">
+   <forward name="success" path="page.catestatusdemedidores"/>
+   <forward name="editRow" path="/catMeterStatusEdit.jsp"/>
+  </action>
+   <action path="/catmotivocondicional" type="com.tecmty.struts.action.CatConditionalMotiveAction" name="catConditionalMotiveForm">
+   <forward name="success" path="page.catmotivocondicional"/>
+   <forward name="editRow" path="/catConditionalMotiveEdit.jsp"/>
+  </action>
+     <action path="/catpreciodemedidores" type="com.tecmty.struts.action.CatMeterPriceAction" name="catMeterPriceForm">
+   <forward name="success" path="page.catpreciodemedidores"/>
+   <forward name="editRow" path="/catMeterPriceEdit.jsp"/>
+  </action>
+  <action path="/catreasonrejection" name="catReasonRejectionForm" type="com.tecmty.struts.action.CatReasonRejectionAction">
+    <forward name="success" path="page.catreasonrejection"/>
+    <forward name="editRow" path="/catreasonrejectionedit.jsp"/>
+  </action> 
+ <action path="/catresidentialzonetype" name="catResidentialZoneTypeForm" type="com.tecmty.struts.action.CatResidentialZoneTypeAction">
+    <forward name="success" path="page.catresidentialzonetype"/>
+    <forward name="editRow" path="/catResidentialZoneTypeEdit.jsp"/>
+  </action>
+  <action path="/catsubsistema" type="com.tecmty.struts.action.CatSubsistemaAction" name="catSubsistemaForm">
+    <forward name="success" path="page.catsubsistema"/>
+    <forward name="editRow" path="/catSubsistemaEdit.jsp"/>
+  </action>
+  <action path="/catsector" type="com.tecmty.struts.action.CatSectorAction" name="catSectorForm">
+    <forward name="success" path="page.catsector"/>
+    <forward name="editRow" path="/catSectorEdit.jsp"/>
+  </action>
+  <action path="/catmotivocancelacion" type="com.tecmty.struts.action.CatMotivoCancelacionAction"
+          name="catMotivoCancelacionForm">
+    <forward name="success" path="page.catmotivocancelacion"/>
+    <forward name="editRow" path="/catMotivoCancelacionEdit.jsp"/>    
+  </action>
+  <action path="/catPaymentLocalization" type="com.tecmty.struts.action.CatPaymentLocalizationAction"
+          name="catPaymentLocalizationForm">
+    <forward name="success" path="page.catPaymentLocalization"/>
+    <forward name="editRow" path="/payLocalizationsEdit.jsp"/>
+  </action>
+  <action path="/facturaCliente" type="com.tecmty.struts.action.FacturaClienteAction" name="facturaClienteForm">
+     <forward name="success" path="page.facturaCliente"/>
+  </action>
+  <action path="/ajusteFactura" type="com.tecmty.struts.action.AjusteFacturaAction" name="ajusteFacturaForm">
+    <forward name="success" path="page.ajusteFactura"/>
+  </action>
+   <action path="/catCreditCard" type="com.tecmty.struts.action.CatCreditCardAction" name="catCreditCardForm">
+    <forward name="success" path="page.catCreditCard"/>
+    <forward name="insertRow" path="page.CapturaCatCreditCard"/>
+   <forward name="editRow" path="page.actualizacionCreditCard"/>
+    </action>
+     <action path="/catMeters" type="com.tecmty.struts.action.CatMetersAction" name="catMetersForm">
+    <forward name="success" path="page.catMeters"/>
+    <forward name="insertRow" path="page.CapturaMedidor"/>
+   <forward name="editRow" path="page.actualizaMedidor"/>
+    </action>
+  <action path="/tdcTarjetaCredito" name="tdcTarjetaCreditoForm" type="com.tecmty.struts.action.TDCTarjetaCreditoAction">
+    <forward name="success" path="page.tdcMenu"/>
+    <forward name="reporte" path="page.tdcReporte"/>
+    <forward name="generacion" path="page.tdcGeneracion"/>
+    <forward name="renombrar" path="page.tdcRenombrar"/>
+    <forward name="aplicar" path="page.tdcAplicar"/>
+    <forward name="aplicarRespRc" path="page.tdcAplicarRespRc"/>
+    <forward name="aplicarRespLq" path="page.tdcAplicarRespLq"/>
+    <forward name="reactivar" path="page.tdcReactivar"/>
+  </action>
+  <action path="/reImpresionCreditNote" name="reImpresionCreditNoteForm" type="com.tecmty.struts.action.ReImpresionCreditNoteAction">
+    <forward name="success" path="page.reImpresionCreditNote"/>
+  </action>
+  
+  <action path="/reporteSAT" type="com.tecmty.struts.action.ReporteSATAction" name="reporteSATForm">
+    <forward name="success" path="page.reporteSAT"/>
+     </action>
+     
+  <action path="/userXRoles" type="com.tecmty.struts.action.UserXRolesAction" name="userXRolesForm">
+    <forward name="success" path="page.userXRoles"/>
+    <forward name="editRow" path="/userXRolesEdit.jsp"/>
+    </action>
+    
+    <action path="/permisos" type="com.tecmty.struts.action.PermisosAction" name="PermisosForm">
+    <forward name="success" path="page.permisos"/>
+    <forward name="editRow" path="/permisosEdit.jsp"/>
+    </action>
+    
+ <action path="/catFacturaSistema" type="com.tecmty.struts.action.CatFacturaSistemaAction" name="catFacturaSistemaForm">
+    <forward name="success" path="page.catFacturaSistema"/>
+   <forward name="editRow" path="/catFacturaSistemaEdit.jsp"/>
+   <forward name="info" path="/insysInfo.jsp"/>
+    </action>
+    
+    
+  <action path="/catSeriesFolios" type="com.tecmty.struts.action.CatSeriesFoliosAction" name="CatSeriesFoliosForm">
+   <forward name="success" path="page.catSeriesFolios"/>
+   <forward name="editRow" path="/catSerieFolioEdit.jsp"/>
+  </action>    
+  
+ <action path="/generacionLayout" type="com.tecmty.struts.action.GeneracionLayoutAction" name="GeneracionLayoutForm">
+   <forward name="success" path="page.generacionLayout"/>
+  </action> 
+  
+  <action path="/cargaFactores" type="com.tecmty.struts.action.CargaFactoresAction" name="cargaFactoresForm">
+   <forward name="success" path="page.cargaFactores"/>
+  </action>
+  
+  <action path="/reporteDescMensual" type="com.tecmty.struts.action.ReporteDescMensualAction" name="ReporteDescMensualForm">
+   <forward name="success" path="page.reporteDescMensual"/>
+  </action> 
+  <action path="/tipoFacturacion" type="com.tecmty.struts.action.CatTipoFacturacionAction" name="CatTipoFacturacionForm">
+        <forward name="success" path="page.CatTipoFacturacion"/>
+        <forward name="editRow" path="/CatTipoFacturacionAled.jsp"/> <!-- Aled = Concatenacion de las palabras "alta" y "editar"-->
+    </action>
+<action path="/PaymentType" type="com.tecmty.struts.action.CatPaymentTypeAction" name="catPaymentTypeForm">
+        <forward name="success" path="page.catPaymentType"/>
+        <forward name="editRow" path="/catPaymentTypeAled.jsp"/> <!-- Aled = Concatenacion de las palabras "alta" y "editar"-->
+    </action>
+  
+    <action path="/ConfCFDI" type="com.tecmty.struts.action.ConfCfdiAction" name="ConfCfdiForm">
+        <forward name="success" path="page.confCfdi"/>
+        <forward name="errorDB" path="page.confCfdi"/>
+        <forward name="editRow" path="/confCfdiEdit.jsp"/>    
+    </action>
+  <action path="/monitorLecturas" type="com.tecmty.struts.action.MonitorLecturasAction" name="MonitorLecturasForm">
+    <forward name="success" path="page.monitorLecturas"/>
+    <forward name="registrar" path="/registrarLecturas.do"/>
+    <forward name="menu" path="page.inicioSCS"/>
+  </action>
+    <action path="/timbradoPagos" type="com.tecmty.struts.action.TimbradoPagosAction" name="TimbradoPagosForm">
+        <forward name="success" path="page.timbradoPagos"/>
+    </action>
+  <action path="/uuidStatus" type="com.tecmty.struts.action.UuidStatusAction" name="UuidStatusForm">
+   <forward name="success" path="page.uuidStatus"/>
+  </action>
+  <action path="/registroEntrega" type="com.tecmty.struts.action.RegistroEntregaAction" name="RegistroEntregaForm">
+    <forward name="success" path="page.registroEntrega"/>
+    <forward name="ubicacionMap" path="page.registroEntregaMap"/>
+  </action>
+  <action path="/consecutivoFacturas" type="com.tecmty.struts.action.ConsecutivoFacturasAction" name="ConsecutivoFacturasForm">
+    <forward name="success" path="page.consecutivoFacturas"/>
+  </action>
+  
+  <!-- Dashboard -->
+  <action path="/dashboard" type="com.tecmty.struts.action.DashboardAction" name="DashboardForm">
+  	<forward name="success" path="page.dashboardIndex"/>
+  	<forward name="screenGeneral" path="page.dashboard"/>
+    <forward name="successGeneral" path="page.dashboardMedicion"/>
+    <forward name="successMap" path="page.dashboardMap"/>
+    <forward name="screenComercial" path="page.dashboardComercial"/>
+    <forward name="screenMapFilters" path="page.dashboardMapFilter"/>
+    <forward name="screenAnomalies" path="page.dashboardAnomalies"/>
+ 	<forward name="screenAdeudos" path="page.dashboardAdeudos"/>
+  </action>
+  
+ </action-mappings>
+ <message-resources parameter="com.tecmty.struts.AppResources"/>
+ <plug-in className="org.apache.struts.tiles.TilesPlugin">
+  <set-property property="definitions-config" value="/WEB-INF/tiles-defs.xml"/>
+  <set-property property="moduleAware" value="true"/>
+  <set-property property="definitions-parser-validate" value="true"/>
+ </plug-in>
+</struts-config>

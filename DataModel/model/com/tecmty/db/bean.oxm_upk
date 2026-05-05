@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<?Oracle-JDeveloper Artifact = '1.1'?>
+<artifact xmlns="http://xmlns.oracle.com/jdeveloper/modeler/artifact" name="bean" type="UMLPackage" cid="d8f56775-0115-1000-800b-c0a80e5b42b4::com.tecmty.db.bean::UMLPackage">
+   <property xmlns="">
+      <cid name="NAMESPACE_REFERENCE" key="d8efa594-0115-1000-8009-c0a80e5b42b4::com.tecmty.db::UMLPackage"/>
+      <null name="COMMENT"/>
+      <null name="IMAGE"/>
+   </property>
+   <backreference xmlns=""/>
+   <children xmlns=""/>
+</artifact>

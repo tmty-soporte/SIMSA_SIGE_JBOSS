@@ -1,0 +1,1 @@
+    <script language="javaScript" src="js/indexScs.js" type="text/javascript"></script>

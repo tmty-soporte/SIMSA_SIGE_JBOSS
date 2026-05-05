@@ -1,0 +1,80 @@
+body:nth-of-type(1) .tableTitle{
+    	background: #f3f3f3;
+	font-size: 20px;
+	font-weight: bold;
+	padding: 0px 5px;
+        text-align: center;
+}
+
+div#main-menu-bar{
+    display: none;
+}
+div#main-menu-bar table{
+    display: none;
+}
+body:nth-of-type(1) .title2 { 
+    margin: auto; 
+    font-size: 13px;
+    background-image: url('../img/headerbottom.gif');
+    /*width: 700px;*/
+    width: 500px;
+    color: #ffffff;
+}
+.title{
+	font-size: 20px;
+	font-weight: bold;
+	/*background-image: url('../img/header.jpg');*/
+	width: 700px;
+	color: #484747;
+/*	color: #000000; */
+	text-align: center;
+}
+.footer{
+	width: 700px;
+	color: #a0a0a0;
+/*	color: #000000; 
+	text-align: left;*/
+}
+#main-menu-bar-table{
+    width:705px;
+}
+#registrar-lecturas-table{
+    width: 500px;
+}
+#contra_salir{
+    display: none;
+}
+.field-table{
+    width: 250px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #484747;
+    background: white;
+}
+#boton-retroceso-mobile2{
+    font-family: tahoma;
+    font-weight: bold;
+    display: block;
+    position:relative;
+    left: -207px;
+    width: 85px;
+    border: 1px solid black;
+    padding: 1px;
+    height: 20px;
+    border-radius: 5px;
+    background-color: #F3F3F3;
+    color: #484747;
+    margin-botton:10px;    
+}
+#boton-retroceso-mobile{
+    display: block;
+    position:relative;
+    left: -100px;
+    width: 60px;
+    border: 1px solid black;
+    padding: 1px;
+    height: 20px;
+    border-radius: 5px;
+    background-color: #F3F3F3;
+    color: #484747;
+}

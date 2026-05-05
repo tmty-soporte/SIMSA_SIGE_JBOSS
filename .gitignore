@@ -1,0 +1,30 @@
+# Archivos compilados Java
+*.class
+
+# Empaquetados Java
+*.war
+*.ear
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.swp
+
+# Carpetas comunes de build
+target/
+build/
+out/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+
+*.java.bak
+
+
+Web/classes/
+.svn/

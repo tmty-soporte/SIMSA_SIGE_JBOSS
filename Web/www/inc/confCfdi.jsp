@@ -1,0 +1,1 @@
+<script src="js/confCfdi.js" type="text/javascript"></script>

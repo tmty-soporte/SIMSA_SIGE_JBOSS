@@ -1,0 +1,159 @@
+<%@ page contentType="text/html;charset=windows-1252" errorPage="/error.jsp"%>
+<%@ page import="com.tecmty.struts.form.FormBase"%>
+<%@ page import="com.tecmty.util.Pager"%>
+<!--aqui empiezan los taglibs requeridos -->
+<%@ taglib uri="http://struts.apache.org/tags-html" prefix="html"%>
+<%@ taglib uri="http://struts.apache.org/tags-bean" prefix="bean"%>
+<%@ taglib uri="http://struts.apache.org/tags-logic" prefix="logic"%>
+<!--aqui terminan los taglibs requeridos -->
+<table width="100%" style="height:100%">
+      <tr>
+        <td align="center">
+          <html:form method="post" action="/applications.do">
+            <html:hidden property="axn"/>
+            <html:hidden property="j2p"/>
+            <html:hidden property="pgs"/>
+            <!--aqui empiezan los filtros-->
+<table border="0" cellpadding="0" cellspacing="0" align="center"><tr><td><img border="0" src="img/tl.gif"></td><td class="mtb"></td><td><img border="0" src="img/tr.gif"></td></tr><tr><td class="mlb"></td><td class="mbg">
+<table border="0" cellspacing="0">
+              <tr>
+                <td class="headerTable" colspan="2">
+                  <bean:message key="aplicaciones.title"/>
+                </td>
+              </tr>
+              <tr>
+                <td class="headerTable" align="right">
+                  <bean:message key="aplicaciones.name"/>
+                  :
+                </td>
+                <td>
+                  <html:text styleClass="input" property="appName"/>
+                </td>
+              </tr>
+              <tr>
+                <td class="headerTable" align="right">
+                  <bean:message key="aplicaciones.status"/>
+                  :
+                </td>
+               <td align="left"><logic:present name="aplicaciones.tipoStatus" scope="session">
+                  <html:select property="appStatus" styleClass="input" style="width:100%">
+                      <html:options collection="aplicaciones.tipoStatus" property="key" labelProperty="value"/></html:select>       
+</logic:present></td>
+              </tr>
+              <tr>
+                <td colspan="2" align="right">
+                 <button class="boton" onclick="fBtnSubmit(this.form,'find')" onmouseover="fActivo(this.firstChild);" onmouseout="fInactivo(this.firstChild);"><img src="img/botonejecutar1.gif" border="0" alt="Buscar"></button>
+                               
+                </td>
+              </tr>
+            </table>
+
+<!--aqui terminan los filtros-->
+
+            <!--aqui empiezan los resultados-->
+            <table cellspacing="4" cellpadding="0">
+              <tr>
+                <td align="left">
+                  <!--aqui empiezan los botones de edicion-->
+                  <table cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td>
+                        <button class="boton" onclick="fBtnAgregar(this.form);return false;" onmouseover="fActivo(this.firstChild);" onmouseout="fInactivo(this.firstChild);"><img src="img/botonanadir1.gif" border="0" alt="Agregar"></button>
+                        <button class="boton" onclick="fBtnBorrar(this.form);" onmouseover="fActivo(this.firstChild);" onmouseout="fInactivo(this.firstChild);"><img src="img/botonquitar1.gif" border="0" alt="Borrar"></button>
+		        <button class="boton" onclick="fBtnEditar(this.form);return false;" onmouseover="fActivo(this.firstChild);" onmouseout="fInactivo(this.firstChild);"><img src="img/botoneditar1.gif" border="0" alt="Editar"></button>
+                    
+                    </td>
+                    </tr>
+                  </table>
+                  <!--aqui terminan los botones de edicion-->
+                </td>
+                <td align="right">
+                  <!--aqui empiezan los botones de navegacion-->
+                  <table cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td>
+                        <%	String keyPage = (String)request.getAttribute(FormBase.KEY_PAGER);
+	if(keyPage != null){
+		Pager pager = (Pager)session.getAttribute(keyPage);
+		if(pager != null && pager.getNumPages()>0){
+			out.println( pager.isFirst() ? "<span class=\"inputDis\"><<</span>" : "<a href=\".\" onclick=\"fBtnSubmit(document.forms[0],'pager.first');return false;\"><<</a>");
+			out.println(!pager.hasPrev() ? "<span class=\"inputDis\"><</span>"     : "<a href=\".\" onclick=\"fBtnSubmit(document.forms[0],'pager.prev');return false;\"><</a>"     );
+			for(int i=pager.getIRange();i<=pager.getFRange();i++)
+				out.println(i == pager.getCurrentPage() ? "<span class=\"inputDis\">" + i + "</span>" : "<a href=\".\" onclick=\"fBtnSubmit(document.forms[0],'pager.jump'," + i + ");return false;\">" + i + "</a>");
+			out.println(!pager.hasNext() ? "<span class=\"inputDis\">></span>"     : "<a href=\".\" onclick=\"fBtnSubmit(document.forms[0],'pager.next');return false;\">></a>"    );
+			out.println(pager.isLast()   ? "<span class=\"inputDis\">>></span>" : "<a href=\".\" onclick=\"fBtnSubmit(document.forms[0],'pager.last');return false;\">>></a>");
+		request.setAttribute("tabla",pager.getPage());
+                }
+		
+	//}else{
+		//keyPage = "sinPagina";
+	}
+%>
+                        <logic:present name="pager.pageSizes" scope="session">
+                          <html:select property="sel" styleClass="input"
+                                       onchange="fBtnSubmit(document.forms[0],\'pager.setPg\',this.value);return false;">
+                            <html:options name="pager.pageSizes"/>
+                          </html:select>
+                        </logic:present>
+                      </td>
+                    </tr>
+                  </table>
+                  <!--aqui terminan los botones de navegacion-->
+                </td>
+              </tr>
+              <tr>
+                <td colspan="2">
+                  <!--aqui empieza el grid de resultados-->
+                  <table border="0" cellspacing="1">
+                    <tr class="headerGrid">
+                      <th>
+                        <input type="checkbox" name="cbAll"
+                               onclick="fCheckAll(this.form.elements,this.checked)"/>
+                      </th>
+                      <th>
+                        <bean:message key="aplicaciones.name"/>
+                      </th>
+                      <th>
+                        <bean:message key="aplicaciones.status"/>
+                      </th>
+                    </tr>
+                    <%	boolean toogle = false;
+%>
+                    <logic:present name="tabla" scope="request">
+                      <logic:iterate name="tabla" id="aplicaciones"
+                                     type="com.tecmty.db.bean.ApplicationsDO">
+                        <%	toogle = !toogle;
+%>
+                        <tr align="center" class="tableResults<%=toogle?0:1%>">
+                          <td>
+                            <html:multibox property="cbId"
+                                           onclick="checkIt(this.form.cbAll,this.checked);">
+                            <bean:write name="aplicaciones" property="pk"/></html:multibox>
+                          </td>
+                          <td>
+                            <bean:write name="aplicaciones" property="appName"/>
+                          </td>
+                          <td>
+                            <bean:write name="aplicaciones"
+                                        property="appStatus"/>
+                          </td>
+                        </tr>
+                      </logic:iterate>
+                    </logic:present>
+                    <logic:notPresent name="tabla" scope="request">
+                      <tr align="center" class="tableResults0">
+                        <td colspan="7" class="error" align="center"><bean:message key="general.sinDatos"/></td>
+                      </tr>
+                    </logic:notPresent>
+                  </table>
+                  <!--aqui termina el grid de resultados-->
+                </td>
+              </tr>
+            </table>
+            </td><td class="mrb"></td></tr><tr><td><img border="0" src="img/bl.gif"></td><td class="mbb"></td><td><img border="0" src="img/br.gif"></td></tr></table>
+            <br/>
+            <!--aqui terminan los resultados-->
+          </html:form>
+        </td>
+      </tr>
+    </table>

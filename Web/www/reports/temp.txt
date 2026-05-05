@@ -1,0 +1,6 @@
+Favor de no poner nada en este archivo, ni en este directorio, ya que todo archivo que se genere en este directorio sera 
+eliminado al dia siguiente.
+
+Por su atencion mil gracias.
+
+Come frutas y verduras.

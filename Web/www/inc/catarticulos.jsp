@@ -1,0 +1,1 @@
+    <script language="javaScript" src="js/catarticulos.js" type="text/javascript"></script>
